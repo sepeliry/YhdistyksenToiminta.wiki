@@ -17,6 +17,8 @@ esimerkki: [[https://trac.cc.jyu.fi/projects/npo/wiki/pelisuunnittelu/EsimerkkiL
 
 Jos haluat lisätä kuvan, käytä Githubin issue trackeriä (oikeassa laidassa oleva pallura, jonka sisällä on huutomerkki). Kommentoi siellä **Images** nimistä issueta ja raahaa ja pudota kuvatiedosto omalta koneelta kommenttilaatikkoon. Kun lähetät k.o. kommentin, kuva lähetetään Githubiin ja voit Copy/pastettaa sen URL:in (eli osoitteen) klikkaamalla kuvaa hiiren oikealla. Nyt täällä wikin muokkauslaatikossa voit käyttää kyseistä leikepöydällä olevaa URL-osoitetta kuvan lisäämisessä (tuo kuvan näköinen kuvake tuolla työkalupalkissa h1/h2/h3 jne oikealla puolella.
 
+![Kuvallinen selitys](https://help.github.com/assets/images/help/pull_requests/dragging_images.gif)
+
 # Kilpailutyöt
 
 ## 1. Action Movie Tactics
