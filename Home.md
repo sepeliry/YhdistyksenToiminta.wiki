@@ -5,7 +5,7 @@ Tervetuloa Sepeli ry:n Pelikerhon wikiin!
 * Avoimen lähdekoodin 3D-mallinnustyökalu [Blender](http://www.blender.org/), sen pelimoottori [BGE](http://wiki.blender.org/index.php/Doc:2.6/Manual/Game_Engine) ja näiden käyttöön tutustuttava [johdantokurssi 3D-pelien tekemiseen](http://j.mp/sjk3dpk)
 
 ## Kerhon tuottamat peli-ideat
-[Peli-ideakilpailu syksyllä 2014]
+[[Peli-ideakilpailu syksyllä 2014]]
 
 ## Kerhossa tehtyjä pelejä
 * **Blendercraft** - Minimalistinen Minecraft klooni Blenderillä
