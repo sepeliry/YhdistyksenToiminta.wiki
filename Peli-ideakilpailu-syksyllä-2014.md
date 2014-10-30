@@ -17,6 +17,8 @@ esimerkki: [[https://trac.cc.jyu.fi/projects/npo/wiki/pelisuunnittelu/EsimerkkiL
 # Kilpailutyöt
 
 ## 1. Action Movie Tactics
+
+
 **Pelin tiedot:** "Action Movie Tactics", 1 pelaaja, PC / Tabletit (Unity tai Blender Game Engine)
 
 **Pelin tarina:** Monissa toimintaleffoissa on ikimuistettavia ammuskelukohtauksia, kuten nyt vaikka Matrixin aulakohtaus (josta yllä oleva hahmotelmakin on), Lahjomattomien portaikko, Terminator 2:n Cyberdyne, Arpinaaman loppuammuskelu ym. Nyt ei enää tarvitse sohvan nurkassa passiivisena jännittää, kuinka käy, vaan voit ottaa ohjat omiin käsiisi. Action Movie Tactics antaa sinun asettua sankareiden (tai pahisten!) puolelle ja katsoa miten sinä hoitaisit tilanteen selvittelyn silloin kun puhe ei enää riitä.
