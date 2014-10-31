@@ -2,6 +2,8 @@
 
 8.10. kerhotapaamisessa päätimme enemmän tai vähemmän yhdessä pitää kerhon sisäisen peli-ideakilpailun. Voittaja saa kerhon tuen taakseen, eli lähdemme yhdessä työstämään voittavasta peli-ideasta valmista peliä (toki jos on oma peliprojekti, sitä saa työstää. Kerhopelin tekemiseen osallistuminen on vapaaehtoista). Kilpailun tavoite on löytää kerholaisille yhteinen urakka, joka tekee pelihomman opettelusta mielenkiintoisempaa ja tavoitteellisempaa. Samalla te, joiden haaveena on hakeutua pelialalle töihin saatte työnäytteitä portfolioonne. Niistä arvioidaan osaamista työhaastatteluissa.
 
+En enää aseta kilpailulle takarajaa, vaan se on sitten kun kilpailutöitä on "tarpeeksi". Älä silti panttaa ideoitasi, vaan pistä niitä rohkeasti esiin. Vain niin ideat kasvavat ja jalostuvat. Ja parhaassa tapauksessa ideasi voittaa ja saat kerhon avun sen toteuttamiseksi peliksi asti.
+
 # Osallistuminen 
 
 Osallistu kilpailuun lisäämällä tälle wikisivulle luonnos peli-ideastasi. Luonnos voi olla piirretty käsin, koneella tai jopa jollain pelimoottorilla. Kirjoita luonnoksen kuvaukseen:
