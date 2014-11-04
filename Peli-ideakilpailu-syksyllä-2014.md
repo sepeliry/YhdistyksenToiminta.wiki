@@ -71,4 +71,4 @@ Kun pelaaja aloittaa pelaamisen, hän pelaa omassa maailmassaan, mutta jos pelaa
 * mahdollisesti luolaston satunnainen luominen
 
 
-`Kommenttina: http://www.gamasutra.com/view/news/123031/Analysis_The_Eight_Rules_Of_Roguelike_Design.php`
+_Kommenttina: http://www.gamasutra.com/view/news/123031/Analysis_The_Eight_Rules_Of_Roguelike_Design.php_
