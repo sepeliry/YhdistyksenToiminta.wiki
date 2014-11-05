@@ -11,7 +11,9 @@ Pelikerho on Seinäjoella toimiva digitaalisten pelien kehitykseen keskittynyt j
 
 Viikko | Pvm. | Aihe
 --- | --- | ---
-1 | 2 | 3
+TO | DO | Täytä
+45 | 5.11.2014 | [[Luento pelitekoälystä]]
+TO | DO | Suunnittele
 
 ### Esitysosien kalvoja
 
