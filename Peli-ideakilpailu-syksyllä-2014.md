@@ -106,7 +106,7 @@ Uusia pelimuotoja voi avata keräämällä pisteitä pelaamalla peliä muiden ih
 Pelaaja voi vuoronsa aikana tehdä yhden seuraavista:
 - Luoda uuden ehdotuksen (esim. max. 70 merkkiä ja 5 sanaa)
 - Julistaa luodun ehdotuksen todeksi tai epätodeksi
-- Osoittaa ehdotuksen loogisesta ristiriidasta vastustajan ehdotusten välillä
+- Osoittaa ehdotuksen loogisesta ristiriidasta vastustajan hyväksymien tai hylkäämien ehdotusten välillä
 - Ehdottaa argumentointi- tai muuta virhettä
 
 Piste-erot syntyvät, kun vastustaja hyväksyy joko argumentointivirheen tai loogisen ristiriidan, muuttaa hyväksyntänsä tai poistaa argumenttinsa.
