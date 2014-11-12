@@ -19,4 +19,4 @@
 * moninpeliominaisuudet
 * viimeistely. esim. pikakomennot, kuten juokse ylös-/alaspäin portaille (jotta hahmon vaihto ei olisi kivuliasta)
 
-_Kommenttina kahteen edelliseen: http://www.gamasutra.com/view/news/123031/Analysis_The_Eight_Rules_Of_Roguelike_Design.php_
+_Lisälukemista roguelikeistä: http://www.gamasutra.com/view/news/123031/Analysis_The_Eight_Rules_Of_Roguelike_Design.php_
