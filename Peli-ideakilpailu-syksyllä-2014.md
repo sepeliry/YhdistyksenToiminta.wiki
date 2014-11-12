@@ -109,7 +109,7 @@ Pelaaja voi vuoronsa aikana tehdä yhden seuraavista:
 - Osoittaa ehdotuksen loogisesta ristiriidasta vastustajan hyväksymien tai hylkäämien ehdotusten välillä
 - Ehdottaa argumentointi- tai muuta virhettä
 
-Piste-erot syntyvät, kun vastustaja hyväksyy joko argumentointivirheen tai loogisen ristiriidan, muuttaa hyväksyntänsä tai poistaa argumenttinsa.
+Piste-erot syntyvät, kun vastustaja hyväksyy joko argumentointivirheen tai loogisen ristiriidan, muuttaa hyväksyntänsä tai poistaa argumenttinsa. Myös mihinkään pelialueen ehdotukseen yhdistämättömät ehdotukset synnyttävät piste-eroja.
 Mikäli vastapuoli ei hyväksy mitään ristiriitoja tai argumentointivirheitä, hänestä tulee todennäköisesti ruudunkaappausviihdettä. Tämä toimii motivaattorina kummallekin osapuolelle pysyä rehellisenä ja kohteliaana.
 
 Peli jatkuu, kunnes jäljellä on enää yksi pelaaja tai kun päästään ennalta määriteltyyn piste-eroon.
