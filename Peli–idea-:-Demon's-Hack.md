@@ -17,3 +17,6 @@ Kun pelaaja aloittaa pelaamisen, hän pelaa omassa maailmassaan, mutta jos pelaa
 * roolipeliominaisuudet, esim. kokemuksen ja tavaroiden kerääminen ja päivittämin
 * tehdä muutama käsin tehty kerros luolastoon ja loppuun vaikka sitten jonkinlainen päävastus
 * mahdollisesti luolaston satunnainen luominen
+
+
+_Lisälukemista roguelikeistä: http://www.gamasutra.com/view/news/123031/Analysis_The_Eight_Rules_Of_Roguelike_Design.php_
