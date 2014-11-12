@@ -1,3 +1,12 @@
+# Kilpailutyöt (satunnaisessa järjestyksessä)
+* [[Peli–idea : Evol]]
+* [[Peli–idea : SuperFighter]]
+* [[Peli–idea : Honesty]]
+* [[Peli–idea : Demon's Hack]]
+* [[Peli–idea : S Adventure]]
+* [[Peli–idea : Kyōiku kanji Quest  – Quest of the 47 Ronin]]
+* [[Peli–idea : ActionMovieTactics]]
+
 # Johdanto
 
 8.10. kerhotapaamisessa päätimme enemmän tai vähemmän yhdessä pitää kerhon sisäisen peli-ideakilpailun. Voittaja saa kerhon tuen taakseen, eli lähdemme yhdessä työstämään voittavasta peli-ideasta valmista peliä (toki jos on oma peliprojekti, sitä saa työstää. Kerhopelin tekemiseen osallistuminen on vapaaehtoista). Kilpailun tavoite on löytää kerholaisille yhteinen urakka, joka tekee pelihomman opettelusta mielenkiintoisempaa ja tavoitteellisempaa. Samalla te, joiden haaveena on hakeutua pelialalle töihin saatte työnäytteitä portfolioonne. Niistä arvioidaan osaamista työhaastatteluissa.
@@ -21,14 +30,6 @@ Jos haluat lisätä kuvan, käytä Githubin issue trackeriä (oikeassa laidassa 
 
 ![Kuvallinen selitys](https://help.github.com/assets/images/help/pull_requests/dragging_images.gif)
 
-# Kilpailutyöt (satunnaisessa järjestyksessä)
-* [[Peli–idea : Evol]]
-* [[Peli–idea : SuperFighter]]
-* [[Peli–idea : Honesty]]
-* [[Peli–idea : Demon's Hack]]
-* [[Peli–idea : S Adventure]]
-* [[Peli–idea : Kyōiku kanji Quest – Quest of the 47 Ronin]]
-* [[Peli–idea : ActionMovieTactics]]
 
 
 
