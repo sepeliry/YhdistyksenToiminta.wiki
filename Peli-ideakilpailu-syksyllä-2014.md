@@ -22,13 +22,13 @@ Jos haluat lisätä kuvan, käytä Githubin issue trackeriä (oikeassa laidassa 
 ![Kuvallinen selitys](https://help.github.com/assets/images/help/pull_requests/dragging_images.gif)
 
 # Kilpailutyöt (satunnaisessa järjestyksessä)
-[[Peli–idea : Evol]]
-[[Peli–idea : SuperFighter]]
-[[Peli–idea : Honesty]]
-[[Peli–idea : Demon's Hack]]
-[[Peli–idea : S Adventure]]
-[[Peli–idea : Kyōiku kanji Quest – Quest of the 47 Ronin]]
-[[Peli–idea : ActionMovieTactics]]
+* [[Peli–idea : Evol]]
+* [[Peli–idea : SuperFighter]]
+* [[Peli–idea : Honesty]]
+* [[Peli–idea : Demon's Hack]]
+* [[Peli–idea : S Adventure]]
+* [[Peli–idea : Kyōiku kanji Quest – Quest of the 47 Ronin]]
+* [[Peli–idea : ActionMovieTactics]]
 
 
 
