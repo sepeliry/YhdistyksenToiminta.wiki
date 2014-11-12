@@ -1,4 +1,4 @@
-## 4. Honesty
+## Honesty
 **Pelin tiedot**: "Honesty", PC, moninpeli.
 
 **Pelin tarina**: Peli toimii periaatteessa ilman taustatarinaa. Narratiivin voi rakentaa pienellä aloitusvideolla kahdesta muodottomasta energiaolennosta puhumassa keskenään siitä, että ihmisten toiminnan täytyy olla johdonmukaista, olennot eivät vain ymmärrä ihmisten oletuksia ja johtopäätöksiä. He lähtevät yhdessä pelaajan kanssa läpi aika-avaruuden kohtaamaan ihmisiä ja heidän ajatuksiaan.
