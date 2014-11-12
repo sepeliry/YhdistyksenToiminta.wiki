@@ -1,4 +1,4 @@
-## 1. Action Movie Tactics
+## Action Movie Tactics
 
 ![Action Movie Tactics luonnos](https://cloud.githubusercontent.com/assets/8820476/4850722/0ce5ff56-606c-11e4-9b20-fe3608694cb6.png)
 
