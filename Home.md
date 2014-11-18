@@ -16,12 +16,13 @@ Pelikerho on Seinäjoella toimiva digitaalisten pelien kehitykseen keskittynyt j
 * [PySide](http://qt-project.org/wiki/PySide) Qt-kirjaston ohjausta Python-ohjelmointikielellä (ja QML:llä). Soveltuu myös 2D-pelien tekemiseen.
 
 ### Muita mielenkiintoisia työkaluja
-* [Unreal] engine on raskaan sarjan pelimoottori. Todellista state-of-the-art:ia, eli parasta mitä rahalla saa. Selvitteillä on, saisiko kerho muutaman lisenssin käyttöönsä.
-* [Kivy] hieman Qt:n kaltainen kirjasto interaktiivisten kosketusnäyttöystävällisten appsien ja pelien tekemiseen alustalle kun alustalle. Voisi olla sopiva ilmaisuvoimainen kirjasto pelinkehitykseen Pythonilla.
+* [Unreal](https://www.unrealengine.com) engine on raskaan sarjan pelimoottori. Todellista state-of-the-art:ia, eli parasta mitä rahalla saa. Selvitteillä on, saisiko kerho muutaman lisenssin käyttöönsä.
+* [Kivy](http://kivy.org/) hieman Qt:n kaltainen kirjasto interaktiivisten kosketusnäyttöystävällisten appsien ja pelien tekemiseen alustalle kun alustalle. Voisi olla sopiva ilmaisuvoimainen kirjasto pelinkehitykseen Pythonilla.
 
 ## Tapaamiset ja toiminta
 
 ### Menneet 
+
 Viikko | Pvm. | Aihe
 36 | 3.9.2014 | 1. kerhotapaaminen: Kerhon ja sen tarkoituksen esittely, kerholaisten esittäytymiset ja aloituskysely. Paikalla n. 30 henkeä.
 37 | 10.9.2014 | 2. kerhotapaaminen: Kerhossa "wirallisesti" tuetun Jypelin, Visual C#:n ja XNA:n esittely ja asentamissäätöä. Nopeimmat ehtivät aloittaa Pong-tutoriaalin. Paikalla n. 25 henkeä.
@@ -38,12 +39,8 @@ Viikko | Pvm. | Aihe
 46 | 14.11.2014 | Pelipaja kirjastolla: Osana kansallista pelipäivää kerho oli pitämässä kirjastolla Pelipajaa, jossa osallistujat saivat kokeilla pelien tekemistä eri työkaluilla.
 
 ### Tulevat 
+
 Viikko | Pvm. | Aihe
-
-
-
- | DO | Täytä
-
 TO | DO | Suunnittele
 
 ### Esitysosien kalvoja
