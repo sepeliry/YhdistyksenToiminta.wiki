@@ -24,6 +24,7 @@ Pelikerho on Seinäjoella toimiva digitaalisten pelien kehitykseen keskittynyt j
 ### Menneet 
 
 Viikko | Pvm. | Aihe
+--- | --- | ---
 36 | 3.9.2014 | 1. kerhotapaaminen: Kerhon ja sen tarkoituksen esittely, kerholaisten esittäytymiset ja aloituskysely. Paikalla n. 30 henkeä.
 37 | 10.9.2014 | 2. kerhotapaaminen: Kerhossa "wirallisesti" tuetun Jypelin, Visual C#:n ja XNA:n esittely ja asentamissäätöä. Nopeimmat ehtivät aloittaa Pong-tutoriaalin. Paikalla n. 25 henkeä.
 38 | 17.9.2014 | 3. kerhotapaaminen: Esitys aiheesta "Millainen on hyvä peli" ([kalvot](https://github.com/sepeliry/Pelikerho/raw/master/Kalvot/2hyvapeli_kalvot.pdf)) ja keskustelua aiheesta. Paikalla ehkä 20 kerholaista.
@@ -41,7 +42,8 @@ Viikko | Pvm. | Aihe
 ### Tulevat 
 
 Viikko | Pvm. | Aihe
-TO | DO | Suunnittele
+--- | --- | ---
+TO | DO | Kirjaa
 
 ### Esitysosien kalvoja
 
