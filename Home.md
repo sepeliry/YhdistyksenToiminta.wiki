@@ -18,6 +18,7 @@ Pelikerho on Seinäjoella toimiva digitaalisten pelien kehitykseen keskittynyt j
 ### Muita mielenkiintoisia työkaluja
 * [Unreal](https://www.unrealengine.com) engine on raskaan sarjan pelimoottori. Todellista state-of-the-art:ia, eli parasta mitä rahalla saa. Selvitteillä on, saisiko kerho muutaman lisenssin käyttöönsä.
 * [Kivy](http://kivy.org/) hieman Qt:n kaltainen kirjasto interaktiivisten kosketusnäyttöystävällisten appsien ja pelien tekemiseen alustalle kun alustalle. Voisi olla sopiva ilmaisuvoimainen kirjasto pelinkehitykseen Pythonilla.
+* [Flambe](http://getflambe.com) on cross-platform 2D pelikirjasto, jota on kiitetty selkeydestään ja helppoudestaan. Pelit kirjoitetaan HaXe-ohjelmointikielellä ja peli voidaan julkaista mm. Flashinä, HTML5, iOS ja Android. HaXe on ihan kiva kieli, joten kiinnostava työkalu jos pitää kattaa samalla koodilla monta alustaa. 
 
 ## Tapaamiset ja toiminta
 
