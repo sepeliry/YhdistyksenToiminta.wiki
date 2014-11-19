@@ -12,8 +12,8 @@ Pelikerho on Seinäjoella toimiva digitaalisten pelien kehitykseen keskittynyt j
 * [GameMaker](https://www.yoyogames.com/studio) on pitkään olemassaollut ja aktiivisesti kehitetty graafinen työkalu pelien tekemiseen. Pelejä voi rakentaa raahaa-pudota menetelmällä tai sitten kirjoittamalla skriptejä GameMakerin omalla ohjelmoitikielellä. Jussin osaaminen on vanhentunutta, joten kannattaa kysyä suoraan [Ari](ariluoma.net )lta apua.
 * [Unity](http://unity3d.com/) ammattimaiseen pelien tekemiseen tarkoitettu 3D-pelimoottori ja graafinen kehitysympäristö. Skriptaamiseen voi käyttää Javascriptiä, C#:ää tai Python vaikutteista Boo-kieltä. Kerholaisista Antti tietää tästä kenties eniten. 
 * [Adventure Game Studio](http://www.adventuregamestudio.co.uk/) graafinen pelinkehitystyökalu osoita-ja-naksauta (eng. //point-and-click//) seikkailupelien tekemiseen. Kysy Ramilta apua.
-* [Pygame](http://www.pygame.org) ohjelmointikirjasto pelien tekemiseen Python-ohjelmontikielellä. Keskivaikea, sillä Pygame ei sisällä kokonaista pelimoottoria, vaan se pitää toteuttaa itse.
-* [PySide](http://qt-project.org/wiki/PySide) Qt-kirjaston ohjausta Python-ohjelmointikielellä (ja QML:llä). Soveltuu myös 2D-pelien tekemiseen.
+* [Pygame](http://www.pygame.org) ohjelmointikirjasto pelien tekemiseen Python-ohjelmontikielellä. Keskivaikea, sillä Pygame ei sisällä kokonaista pelimoottoria, vaan se pitää toteuttaa itse. Jussi tuntee PyGamen jotenkuten.
+* [PySide](http://qt-project.org/wiki/PySide) Qt-kirjaston ohjausta Python-ohjelmointikielellä (ja QML:llä). Soveltuu myös 2D-pelien tekemiseen. Parhaiten PySiden kanssa osaa auttaa [Pekka](https://github.com/Blastra).
 
 ### Muita mielenkiintoisia työkaluja
 * [Unreal](https://www.unrealengine.com) engine on raskaan sarjan pelimoottori. Todellista state-of-the-art:ia, eli parasta mitä rahalla saa. Selvitteillä on, saisiko kerho muutaman lisenssin käyttöönsä.
@@ -31,14 +31,17 @@ Viikko | Pvm. | Aihe
 38 | 17.9.2014 | 3. kerhotapaaminen: Esitys aiheesta "Millainen on hyvä peli" ([kalvot](https://github.com/sepeliry/Pelikerho/raw/master/Kalvot/2hyvapeli_kalvot.pdf)) ja keskustelua aiheesta. Paikalla ehkä 20 kerholaista.
 39 | 24.9.2014 | 4. kerhotapaaminen: Esitys aiheesta "Peli-idean toteuttaminen" ([kalvot](https://github.com/sepeliry/Pelikerho/raw/master/Kalvot/3prototyypittely_kalvot.pdf)) ja keskustelua. Paikalla ehkä 15 kerholaista.
 40 | 30.9.2014 | Koulutustapahtuma: Live-lähetyksenä seurattava "C#-ohjelmoinnin perusteet Unity 3D:ssä koulutus" Kansalaisopistolla. Unityn pään teknisistä ongelmista johtuen vedetty ad-hoc Unity-tutoriaali. Paikalla 7 henkeä.
-40 | 1.10.2014 | 5. kerhotapaaminen: Esitys aiheesta "Peli-idean pitchaaminen eli myyntipuheen valmistelu ja antaminen" ([kalvot](https://github.com/sepeliry/Pelikerho/blob/master/Kalvot/4pitch_kalvot.pdf)). Paikalla ehkä 15 henkeä.
-41 | 8.10.2014 | 6. kerhotapaaminen: ??? 
-42 | 15.10.2014 | 7. kerhotapaaminen: ??? Syyslomaviikko
-43 | 22.10.2014 | 8. kerhotapaaminen: 
-44 | 29.10.2014 | 9. kerhotapaaminen: 
-45 | 5.11.2014 | 10. kerhotapaaminen: Keskustelua kerhon peliprojektista ja Vierailu[[Luento pelitekoälystä]]
+40 | 1.10.2014 | 5. kerhotapaaminen: Esitys aiheesta "Peli-idean pitchaaminen eli myyntipuheen valmistelu ja antaminen" ([kalvot](https://github.com/sepeliry/Pelikerho/blob/master/Kalvot/4pitch_kalvot.pdf)). Paikalla ehkä n. 15 henkeä.
+41 | 8.10.2014 | 6. kerhotapaaminen: Ennen tapaamista kerho piti osana EU:n laajuista koodausviikkoa ohjelmointityöpajaa. Kerhotapaamisessa avointa keskustelua.
+42 | 15.10.2014 | 7. kerhotapaaminen: Syyslomaviikko. Avointa keskustelua.
+43 | 22.10.2014 | 8. kerhotapaaminen: Versionhallintakoulutus. Pelilukupiirin avaus Amnesia Fortnight 2014 pelidokumenttisarjalla. Paikalla n. 15 kerholaista.
+44 | 29.10.2014 | 9. kerhotapaaminen: Blender-vinkkejä, avointa keskustelua mm. roguelikeistä. Paikalla 10 kerholaista.
+45 | 5.11.2014 | 10. kerhotapaaminen: Keskustelua kerhon peliprojektista ja Timo Kellomäen (TTY) pitämä vierailu[[Luento pelitekoälystä]].
+45 | 6.11.2014 | Pelikerho isännöi yhdessä Sedun kanssa Microsoftin Azure-pilvipalvelukoulutusta. Koulutuksessa oli 35 henkeä, joista n. 5 oli kerholaisia.
 46 | 12.11.2014 | 11. kerhotapaaminen: Peli-idea jamit, jossa syntyi 4 uutta [peli-ideaa](Peli-ideakilpailu-syksyllä-2014) kerhon peli-idea kilpailuun. Lisäksi keskustelua eri markkinaraoista peleille ja muustakin.
-46 | 14.11.2014 | Pelipaja kirjastolla: Osana kansallista pelipäivää kerho oli pitämässä kirjastolla Pelipajaa, jossa osallistujat saivat kokeilla pelien tekemistä eri työkaluilla.
+46 | 14.11.2014 | Pelipaja kirjastolla: Osana kansallista pelipäivää kerho oli pitämässä kirjastolla Pelipajaa, jossa osallistujat saivat kokeilla pelien tekemistä eri työkaluilla. Paikalla kävi noin 10 peleistä kiinnostunutta, joista porukka 10-14v poikia innostui tekemään useammankin pelin.
+47 | 19.11.2014 | Ei kerhotapaamista, vaan vierailu SeAMKin virtuaaliteknologian laboratiorioon. Vierailukohteeseen löysi tusinan verran kerholaisia ja muita vieraita.
+
 
 ### Tulevat 
 
