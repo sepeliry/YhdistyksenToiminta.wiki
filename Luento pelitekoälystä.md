@@ -8,7 +8,7 @@ Pääasiassa pelin hahmojen ja sen kaltaisten ohjailua, mutta sitä voi olla my�
 
 **Insinööritekoäly vs. pelitekoäly,**
 Peleissä ei tarvita täydellisesti ongelmia ratkovaa älyä. Tavoitteena pelaajan flow ja viihtyminen. Keinona esim. tahalliset virheet ja ennaltaarvattavuus (onko pelin toiminnan oppiminen osa peliä)?
-Tavoitteena uskottava äly. Ilmaise myös päätelmät ja aikeet pelaajalle (tell; "pitää käydä vessassa", pomohirviön varoittavat elkeet).
+Tavoitteena uskottava äly. Ilmaise myös päätelmät ja aikeet pelaajalle (tell; "pitää käydä vessassa", pomohirviön jytkyhyökkäyksestä varoittavat elkeet).
 
 **Tylsät ratkaisut:** reittipisteet, katsekeila, ehdot (jos näkyy, hyökkää), skriptit (esim. RTS rakennusjärjestys). Tosin, nämä usein riittävätkin. Em. ratkaisuja voi laajentaa lisäämällä käyttäytymismalleja jolloin tosin koodin kompleksisuus kasvaa.
 
