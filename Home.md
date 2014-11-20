@@ -34,7 +34,7 @@ Viikko | Pvm. | Aihe
 40 | 1.10.2014 | 5. kerhotapaaminen: Esitys aiheesta "Peli-idean pitchaaminen eli myyntipuheen valmistelu ja antaminen" ([kalvot](https://github.com/sepeliry/Pelikerho/blob/master/Kalvot/4pitch_kalvot.pdf)). Paikalla ehkä n. 15 henkeä.
 41 | 8.10.2014 | 6. kerhotapaaminen: Ennen tapaamista kerho piti osana EU:n laajuista koodausviikkoa ohjelmointityöpajaa. Kerhotapaamisessa avointa keskustelua.
 42 | 15.10.2014 | 7. kerhotapaaminen: Syyslomaviikko. Avointa keskustelua.
-43 | 22.10.2014 | 8. kerhotapaaminen: Versionhallintakoulutus. Pelilukupiirin avaus Amnesia Fortnight 2014 pelidokumenttisarjalla. Paikalla n. 15 kerholaista.
+43 | 22.10.2014 | 8. kerhotapaaminen: Versionhallintakoulutus ([kalvot](https://github.com/sepeliry/Pelikerho/raw/master/Kalvot/5svn.pdf)). Pelilukupiirin avaus Amnesia Fortnight 2014 pelidokumenttisarjalla. Paikalla n. 15 kerholaista.
 44 | 29.10.2014 | 9. kerhotapaaminen: Blender-vinkkejä, avointa keskustelua mm. roguelikeistä. Paikalla 10 kerholaista.
 45 | 5.11.2014 | 10. kerhotapaaminen: Keskustelua kerhon peliprojektista ja Timo Kellomäen (TTY) pitämä vierailu[[Luento pelitekoälystä]].
 45 | 6.11.2014 | Pelikerho isännöi yhdessä Sedun kanssa Microsoftin Azure-pilvipalvelukoulutusta. Koulutuksessa oli 35 henkeä, joista n. 5 oli kerholaisia.
