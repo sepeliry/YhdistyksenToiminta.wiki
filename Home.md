@@ -13,7 +13,7 @@ Pelikerho on Seinäjoella toimiva digitaalisten pelien kehitykseen keskittynyt j
 * [Unity](http://unity3d.com/) ammattimaiseen pelien tekemiseen tarkoitettu 3D-pelimoottori ja graafinen kehitysympäristö. Skriptaamiseen voi käyttää Javascriptiä, C#:ää tai Python vaikutteista Boo-kieltä. Kerholaisista Antti tietää tästä kenties eniten. 
 * [Adventure Game Studio](http://www.adventuregamestudio.co.uk/) graafinen pelinkehitystyökalu osoita-ja-naksauta (eng. //point-and-click//) seikkailupelien tekemiseen. Kysy Ramilta apua.
 * [Pygame](http://www.pygame.org) ohjelmointikirjasto pelien tekemiseen Python-ohjelmontikielellä. Keskivaikea, sillä Pygame ei sisällä kokonaista pelimoottoria, vaan se pitää toteuttaa itse. Jussi tuntee PyGamen jotenkuten.
-* [PySide](http://qt-project.org/wiki/PySide) Qt-kirjaston ohjausta Python-ohjelmointikielellä (ja QML:llä). Soveltuu myös 2D-pelien tekemiseen. Parhaiten PySiden kanssa osaa auttaa [Pekka](https://github.com/Blastra).
+* [PySide](http://qt-project.org/wiki/PySide) Qt-kirjaston ohjausta Python-ohjelmointikielellä (ja QML:llä). Soveltuu myös 2D-pelien tekemiseen. Parhaiten PySiden kanssa auttaa [dokumentaatio](https://pyside.github.io/docs/pyside/). Läsnäolevista orgaanisista elämänmuodoista [Pekka](https://github.com/Blastra) pystyy mahdollisesti neuvomaan ratkaisun äärelle.
 
 ### Muita mielenkiintoisia työkaluja
 * [Unreal](https://www.unrealengine.com) engine on raskaan sarjan pelimoottori. Todellista state-of-the-art:ia, eli parasta mitä rahalla saa. Selvitteillä on, saisiko kerho muutaman lisenssin käyttöönsä.
