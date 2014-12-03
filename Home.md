@@ -41,8 +41,8 @@ Viikko | Pvm. | Aihe
 46 | 12.11.2014 | 11. kerhotapaaminen: Peli-idea jamit, jossa syntyi 4 uutta [peli-ideaa](Peli-ideakilpailu-syksyllä-2014) kerhon peli-idea kilpailuun. Lisäksi keskustelua eri markkinaraoista peleille ja muustakin.
 46 | 14.11.2014 | Pelipaja kirjastolla: Osana kansallista pelipäivää kerho oli pitämässä kirjastolla Pelipajaa, jossa osallistujat saivat kokeilla pelien tekemistä eri työkaluilla. Paikalla kävi noin 10 peleistä kiinnostunutta, joista porukka 10-14v poikia innostui tekemään useammankin pelin.
 47 | 19.11.2014 | Ei kerhotapaamista, vaan vierailu SeAMKin virtuaaliteknologian laboratiorioon. Vierailukohteeseen löysi tusinan verran kerholaisia ja muita vieraita.
-
-
+48 | 26.11.2014 | 12. kerhotapaaminen: Valittiin Torchlight pelilukupiiriin, Sepeli ry:n syyskokous. Tapaamisessa 14 kerholaista. 
+49 | 3.12.2014 | 13. kerhotapaaminen: Tiedotusasioita (Torchlight pelilukupiirissä, Ludum Dare tulevana viikonloppuna, Sepeli ry:hyn liittyminen). Peli-ideakilpailun ideapitchit. Paikalla 10 kerholaista. 
 ### Tulevat 
 
 Viikko | Pvm. | Aihe
