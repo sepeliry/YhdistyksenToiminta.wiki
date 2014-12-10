@@ -11,12 +11,12 @@ Koodi:
  * Mielellään lyhimmän polun haku, näkökenttä (line-of-sight) ym.
 
 * Vaiheet
-1. Kentän lataus tiedostosta
-1. Numeronäppäimiöstöllä/hiirellä liikuteltava pelaaja
-1. Merkkien selitykset kun osoittimen vie päälle (Look-toiminto).
-1. Viholliset
-1. Inventaario ja sen käsittely
-1. Toiminnot (juo, syö, lepää ym.)
+ 1. Kentän lataus tiedostosta
+ 1. Numeronäppäimiöstöllä/hiirellä liikuteltava pelaaja
+ 1. Merkkien selitykset kun osoittimen vie päälle (Look-toiminto).
+ 1. Viholliset
+ 1. Inventaario ja sen käsittely
+ 1. Toiminnot (juo, syö, lepää ym.)
 
 Sisällöt
 * 47 roninin kuvaukset, tausta, persoona, erottava tekijä / erikoispiirre
