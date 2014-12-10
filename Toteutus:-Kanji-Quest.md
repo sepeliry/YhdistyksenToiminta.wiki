@@ -15,6 +15,8 @@ Koodi:
  1. Numeronäppäimiöstöllä/hiirellä liikuteltava pelaaja
  1. Merkkien selitykset kun osoittimen vie päälle (Look-toiminto).
  1. Viholliset
+ 1. Näyttö Roninin ominaisuuksille
+ 1. Roninin vaihtomekanismi ovella
  1. Inventaario ja sen käsittely
  1. Toiminnot (juo, syö, lepää ym.)
 
