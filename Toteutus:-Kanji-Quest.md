@@ -23,7 +23,8 @@ Sisällöt
 * vihollistyypit
 * päävihollisen tarina, tausta, eritysipiirteet, vaikuttimet etc.
 * hakemisto merkeille ja niiden merkityksille.
-** mielellään 1001 yleisimmän joukosta
+ * mielellään 1001 yleisimmän joukosta
+ * lista asioista, joille tarvitaan nimi
 * kartta kartanon ensimmäisestä kerroksesta (josta käynti alas)
 * valmiskarttoja / karttaesimerkkejä muutamasta ensimmäisestä kellarikerroksesta
 * esinelista (aseet, panssarit, sakepullot, kirjat (esim. Sun Tzu) ym. mitä voidaan keksiä japanikulttuurista.
