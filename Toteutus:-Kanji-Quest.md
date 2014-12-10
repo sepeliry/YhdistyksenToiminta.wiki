@@ -5,10 +5,10 @@ Avoimet:
 
 Koodi:
 * Tekniikka: C#, Javascript, Python? Engine määrää, mutta tarvitaan ainakin:
-** Tuki UTF-8 (TODO: tarkista, että merkistö tukee Kanji merkkejä)=
-** Monen alustan tuki. Myös mobiili.
-** Voi zoomata, jolloin kamera seuraa pelaajaa.
-** Mielellään lyhimmän polun haku, näkökenttä (line-of-sight) ym.
+ * Tuki UTF-8 (TODO: tarkista, että merkistö tukee Kanji merkkejä)=
+ * Monen alustan tuki. Myös mobiili.
+ * Voi zoomata, jolloin kamera seuraa pelaajaa.
+ * Mielellään lyhimmän polun haku, näkökenttä (line-of-sight) ym.
 
 * Vaiheet
 1. Kentän lataus tiedostosta
