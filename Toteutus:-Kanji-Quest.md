@@ -8,8 +8,8 @@ Toimenkuva | Henkilö | Kuvaus
 **Koodari 2 (junior)** | N.N. | Käyttöliittymä ja toimintojen toteutus
 **Koorari 3 (junior)** | N.N. | Sisältöjen lataus, sisältögeneraattorit ja -editorit
 **Tekninen kirjoittaja/Viestijä (PR)** | N.N. | Käyttöohjeet, mainosmateriaalit, pelinteon dokumentointi, viestintä kerhon sisällä (viikkokatsaukset) ja ulkopuolelle (some). 
-** Sisällöntuottaja 1 ** | N.N. | Vastuu pelihahmoista ja dialogista. Myös viholliset ja pääpahikset. Paljon luovaa kirjoittamista.
-** Sisällöntuottaja 2 ** | N.N. | Vastuu käsin tehdyistä kartoista, niiden välisistä siirtymistä, tilojen kuvauksista ja tarinasta. Paljon pikkutarkkaa nysväystä ja luovaa kirjoittamista.
+**Sisällöntuottaja 1** | N.N. | Vastuu pelihahmoista ja dialogista. Myös viholliset ja pääpahikset. Paljon luovaa kirjoittamista.
+**Sisällöntuottaja 2** | N.N. | Vastuu käsin tehdyistä kartoista, niiden välisistä siirtymistä, tilojen kuvauksista ja tarinasta. Paljon pikkutarkkaa nysväystä ja luovaa kirjoittamista.
 
 
 ## Pelin käyttöliittymä
