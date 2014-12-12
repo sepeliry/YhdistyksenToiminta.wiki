@@ -10,6 +10,7 @@ Toimenkuva | Henkilö | Kuvaus
 **Tekninen kirjoittaja/Viestijä (PR)** | N.N. | Käyttöohjeet, mainosmateriaalit, pelinteon dokumentointi, viestintä kerhon sisällä (viikkokatsaukset) ja ulkopuolelle (some). 
 **Sisällöntuottaja 1 (W1)** | N.N. | Vastuu pelihahmoista ja dialogista. Myös viholliset ja pääpahikset. Paljon luovaa kirjoittamista.
 **Sisällöntuottaja 2 (W2)** | N.N. | Vastuu käsin tehdyistä kartoista, niiden välisistä siirtymistä, tilojen kuvauksista ja tarinasta. Paljon pikkutarkkaa nysväystä ja luovaa kirjoittamista.
+**Äänisuunnittelija (SD)** | N.N. | Äänitehosteet ja taustamusiikki.
 
 
 ## Pelin käyttöliittymä
