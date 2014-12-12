@@ -1,3 +1,17 @@
+## Roolitus
+
+* Project manager (PM) - pitää pelintekemisen oikeilla raiteilla. Ei puutu yksityiskohtiin vaan auttaa ja mahdollistaa.
+* Ohjelmistoarkkitehti - pelin rakenne ja koodin korkean tason suunnittelu
+* Koodari 1 - (senior) pelimoottorin käyttö ja laajentaminen, tekoäly, lyhimmät polut
+* Koodari 2 - (junior) käyttöliittymä ja toimintojen toteutus
+* Koorari 3 - (junior) sisältöjän lataus, sisältögeneraattorit ja -editorit
+* Tekninen kirjoittaja / Viestijä - Käyttöohjeet, mainosmateriaalit, pelinteon dokumentointi, viestintä kerhon sisällä ja ulkopuolelle. 
+* Sisällöntuottaja 1 - vastuu pelihahmoista, dialogista. Myös viholliset ja pääpahikset. Paljon luovaa kirjoittamista.
+* Sisällöntuottaja 2 - vastuu käsin tehdyistä kartoista, niiden välisistä siirtymistä, tilojen kuvauksista ja tarinasta.
+
+
+
+
 ## Pelin käyttöliittymä
 
 ### Avoimet: 
