@@ -4,7 +4,7 @@
 
 * **Aseistus:**
 
-* **Muu varustus:**
+* **Pelimekaaninen erikoisuus:**
 
 * **Sosiaalinen yhteys toiseen roniniin:**
 
