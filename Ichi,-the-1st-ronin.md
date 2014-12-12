@@ -4,7 +4,7 @@
 
 * **Aseistus:** Katana
 
-* **Muu varustus:** Nopeussandaalit
+* **Erikoisuus:** Nopeussandaalit
 
 * **Sosiaalinen yhteys toiseen roniniin:** Ichi epäilee Kaji Midorin hyödyllisyyttä.
 
