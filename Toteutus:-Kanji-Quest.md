@@ -1,3 +1,10 @@
+## Linkit ja vinkit
+* http://www.gamasutra.com/view/news/123031/Analysis_The_Eight_Rules_Of_Roguelike_Design.php
+* http://kivy.org/#home - cross platform Pyhton kirjasto, joka voisi soveltua tähän
+* https://github.com/RedMike/pYendor - pure python roguelike kirjasto. Esim. edellisen kaveriksi.
+* https://code.google.com/p/python-tdl/ - vastaava kuin edellinen. Paremmalla lisenssillä!
+* http://roguesharp.wordpress.com/ - C# roguelike kirjasto. Monotuki, eli mille vaan alustalle.
+
 ## Roolitus
 
 Toimenkuva | Henkilö | Kuvaus
