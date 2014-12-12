@@ -33,6 +33,7 @@ Toimenkuva | Henkilö | Kuvaus
 1. Julkaisu, ansaintamallit ym. (kaikki, erit. PR)
 
 Sitten lisätehtävät:
+
 1. Kehittyneempi tavoitteellinen tekoäly taitavammille ja vaarallisemmille vihollisille (C1+W1+W2)
 1. Näppäinkomentojen konfigurointi ja kosketusnäyttöystävällisyys (SWA+C2+C3)
 1. Moninpelimahdollisuus
