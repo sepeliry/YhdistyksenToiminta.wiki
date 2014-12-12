@@ -1,15 +1,15 @@
 ## Roolitus
 
-* Project manager (PM) - pitää pelintekemisen oikeilla raiteilla. Ei puutu yksityiskohtiin vaan auttaa ja mahdollistaa.
-* Ohjelmistoarkkitehti - pelin rakenne ja koodin korkean tason suunnittelu
-* Koodari 1 - (senior) pelimoottorin käyttö ja laajentaminen, tekoäly, lyhimmät polut
-* Koodari 2 - (junior) käyttöliittymä ja toimintojen toteutus
-* Koorari 3 - (junior) sisältöjän lataus, sisältögeneraattorit ja -editorit
-* Tekninen kirjoittaja / Viestijä - Käyttöohjeet, mainosmateriaalit, pelinteon dokumentointi, viestintä kerhon sisällä ja ulkopuolelle. 
-* Sisällöntuottaja 1 - vastuu pelihahmoista, dialogista. Myös viholliset ja pääpahikset. Paljon luovaa kirjoittamista.
-* Sisällöntuottaja 2 - vastuu käsin tehdyistä kartoista, niiden välisistä siirtymistä, tilojen kuvauksista ja tarinasta.
-
-
+Toimenkuva | Henkilö | Kuvaus
+--- | --- | ---
+**Project manager (PM)** | N.N. | Pitää pelin tekemisen oikeilla raiteillaan. Ei puutu yksityiskohtiin vaan auttaa ja mahdollistaa. Kohdentaa resursseja ym.
+**Ohjelmistoarkkitehti**  | N.N. | Pelin rakenne ja koodin korkean tason suunnittelu
+**Koodari 1 (senior)** | N.N. | Pelimoottorin käyttö ja laajentaminen, tekoäly, lyhimmät polut
+**Koodari 2 (junior)** | N.N. | Käyttöliittymä ja toimintojen toteutus
+**Koorari 3 (junior)** | N.N. | Sisältöjen lataus, sisältögeneraattorit ja -editorit
+**Tekninen kirjoittaja/Viestijä (PR)** | N.N. | Käyttöohjeet, mainosmateriaalit, pelinteon dokumentointi, viestintä kerhon sisällä (viikkokatsaukset) ja ulkopuolelle (some). 
+** Sisällöntuottaja 1 ** | N.N. | Vastuu pelihahmoista ja dialogista. Myös viholliset ja pääpahikset. Paljon luovaa kirjoittamista.
+** Sisällöntuottaja 2 ** | N.N. | Vastuu käsin tehdyistä kartoista, niiden välisistä siirtymistä, tilojen kuvauksista ja tarinasta. Paljon pikkutarkkaa nysväystä ja luovaa kirjoittamista.
 
 
 ## Pelin käyttöliittymä
