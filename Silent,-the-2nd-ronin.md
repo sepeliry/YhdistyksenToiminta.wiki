@@ -4,7 +4,7 @@
 
 * **Aseistus:** Kaksoiswakizashit
 
-* **Pelimekaaninen erikoisuus:** Pystyy paikalla pysyessään muuttua näkymättömäksi vihollisille
+* **Pelimekaaninen erikoisuus:** Pystyy paikallaan pysyessään muuttua näkymättömäksi ohi kulkeville vihollisille, jotka eivät ole vielä nähneet häntä.
 
 * **Sosiaalinen yhteys toiseen roniniin:** Kuuntelee mielellään Buramarun juttuja
 
