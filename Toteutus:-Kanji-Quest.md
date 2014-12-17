@@ -20,6 +20,9 @@ Toimenkuva | Henkilö | Kuvaus
 **Äänisuunnittelija (SD)** | N.N. | Äänitehosteet ja taustamusiikki.
 
 ## Vaiheet
+** HUOM! Siirretty KanjiQuest repositoryn issueträkkeriin **
+https://github.com/sepeliry/KanjiQuest/issues
+
 1. Pelimoottorin ja toteutustekniikan valinta (kaikki)
 1. Lyhyt työkalukoulutus (kaikki)
 1. Tallennuspaikoista, tiedostorakenteesta ym. sopiminen (kaikki)
