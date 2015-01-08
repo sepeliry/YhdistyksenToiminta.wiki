@@ -43,6 +43,12 @@ Viikko | Pvm. | Aihe
 47 | 19.11.2014 | Ei kerhotapaamista, vaan vierailu SeAMKin virtuaaliteknologian laboratiorioon. Vierailukohteeseen löysi tusinan verran kerholaisia ja muita vieraita.
 48 | 26.11.2014 | 12. kerhotapaaminen: Valittiin Torchlight pelilukupiiriin, Sepeli ry:n syyskokous. Tapaamisessa 14 kerholaista. 
 49 | 3.12.2014 | 13. kerhotapaaminen: Tiedotusasioita (Torchlight pelilukupiirissä, Ludum Dare tulevana viikonloppuna, Sepeli ry:hyn liittyminen). Peli-ideakilpailun ideapitchit. Paikalla 10 kerholaista. 
+50 | 9.12.2014 | Pelillistämisseminaari (Pop-up-hub), jossa pelikerholla oli vahva edustus. Seminaarissa oli hyviä listoja pelien koukuttamis- ja palkitsemismekanismeista.
+51 | 10.12.2014 | 14. kerhotapaaminen: peli-ideakilpailun voittajan julkistaminen, pelilukupiiripeli Torchlightille lisäaikaa, keskustelua pelillistämissemniaarin annista, Ludum Daressa syntyneiden kerholaisten pelien esittely. Paikalla 8. 
+51 | 17.12.2014 | 15. kerhotapaaminen: kerhopelin roolitus; keskustelua ja ehdotuksia kerhopelin tekemisessä käytettävistä työkaluista, toteutustekniikoista ja tiedostomuodoista. 9 kerholaista.
+ | JOULULOMA |
+2 | 7.1.2015 | 16. kerhotapaaminen: Työkalujen asentamista kirjaston läppäreille, Python-ohjelmointikielen alkeita, IPython Notebook, L-systeemit ohjelmalliseen kasvien ja puiden kasvattamiseen. Paikalla 11 kerholaista. 
+
 ### Tulevat 
 
 Viikko | Pvm. | Aihe
