@@ -23,7 +23,7 @@ Katso myös [Pong-opas](https://trac.cc.jyu.fi/projects/npo/wiki/Pong/Johdanto).
 ## Itse tehtävät oppaat ja harjoitteet
 
 | Opas    | Kuvaus | Mitä opit  | Vaikeustaso  |
-| ------------- |:-------------:| -----:| -----:|
+| ------------- |:-------------|:-----|:-----:|
 | [Pong](https://trac.cc.jyu.fi/projects/npo/wiki/Pong/Johdanto)    | Yksityiskohtainen opas 1. pelin tekemiseen Jypelillä  | Fysiikkapeli, reunat, ohjaimet, tapahtumat, refaktorointi | Helppo |
 | [Tankkipeli](https://trac.cc.jyu.fi/projects/npo/wiki/tankkipeli/johdanto)  | Opit käyttämään laajemmin Jypelin tarjoamia valmispalikoita. | Valmissisällöt: tankki, aseet, räjähdykset  | Keskivaikea |
 | [Läpsylintu](https://trac.cc.jyu.fi/projects/npo/wiki/Lapsylintu/Vaihe1)  | Flappy Birdsin inspiroima opas | Tasohyppelypelipohjan käyttöä, animointia, ajastin, kentän lataamista tiedostosta | Keskivaikea |
