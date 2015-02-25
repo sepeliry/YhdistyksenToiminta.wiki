@@ -15,6 +15,23 @@ Ohje Jypelin asentamiseen löytyy [täältä](https://trac.cc.jyu.fi/projects/np
 ## Kerhon 3-osainen Jypeli-koulutus
 
 Helmikuussa 2015 kerholla pidettiin 3-osainen koulutus Jypelin käytöstä seuraavalla rakenteella:
-* **1. osa**: ohjelmoinnista, työkaluista ja ensimmäisen pelin ohjelmointi.</BR>[Lataa kalvot (PDF) muistiinpanoineen](https://github.com/sepeliry/Pelikerho/blob/master/Kalvot/6jypeli.pdf?raw=true).
-* **2. osa**: C# kielen perusrakenteita eli muuttujat, ehdot, silmukat. [Lataa kalvot (PDF) muistiinpanoineen](https://github.com/sepeliry/Pelikerho/blob/master/Kalvot/7csharp.pdf?raw=true).
-* **3. osa**: Jypelin valmiit rakenteet eli pelipohjat, pelioliot, ajastimet, aseet, aivot, tehosteet jne. 
+* **1. osa**: ohjelmoinnista, työkaluista ja ensimmäisen pelin ohjelmointi. [Lataa kalvot (PDF) muistiinpanoineen](https://github.com/sepeliry/Pelikerho/blob/master/Kalvot/6jypeli.pdf?raw=true).
+Katso myös [Pong-opas](https://trac.cc.jyu.fi/projects/npo/wiki/Pong/Johdanto).
+* **2. osa**: C# kielen perusrakenteita eli muuttujat, ehdot, silmukat. [Lataa kalvot (PDF) muistiinpanoineen](https://github.com/sepeliry/Pelikerho/blob/master/Kalvot/7csharp.pdf?raw=true). Katso myös [apuja ohjelmointiin -sivut](https://trac.cc.jyu.fi/projects/npo/wiki/ApujaOhjelmointiin).
+* **3. osa**: Jypelin valmiit rakenteet eli pelipohjat, pelioliot, ajastimet, aseet, aivot, tehosteet jne. Tutustu opaslistaan alla.
+
+## Itse tehtävät oppaat ja harjoitteet
+
+| Opas    | Kuvaus | Mitä opit          | Vaikeustaso  |
+| ------------- |:-------------:| -----:|
+| [Pong](https://trac.cc.jyu.fi/projects/npo/wiki/Pong/Johdanto)    | Yksityiskohtainen opas 1. pelin tekemiseen Jypelillä  | Fysiikkapeli, reunat, ohjaimet, tapahtumat, refaktorointi | Helppo |
+| [Tankkipeli](https://trac.cc.jyu.fi/projects/npo/wiki/tankkipeli/johdanto)  | Opit käyttämään laajemmin Jypelin tarjoamia valmispalikoita. | Valmissisällöt: tankki, aseet, räjähdykset  | Keskivaikea |
+
+| [Läpsylintu](https://trac.cc.jyu.fi/projects/npo/wiki/Lapsylintu/Vaihe1)  | Flappy Birdsin inspiroima opas | Tasohyppelypelipohjan käyttöä, animointia, ajastin, kentän lataamista tiedostosta | Keskivaikea |
+
+
+| [Fysiikkaliitokset](https://trac.cc.jyu.fi/projects/npo/wiki/LiitostenKayttaminen)  | Hill Climb Racing tai Porrasturvat tyyppisten pelien ensimmäinen askel | Jypelin fysiikkamoottorin edistynyttä käyttöä | Keskivaikea |
+
+
+
+| [Tekstiseikkailu](https://trac.cc.jyu.fi/projects/npo/wiki/koodauskerho/TekstiseikkailuGUI) | Peli, jota pelataan antamalla tekstimuotoisia komentoja. | WFP (ei Jypeliä vaan peli tehdään Windows ohjelmana), mekkijonojen käsittelyä, olioajattelua, tietorakenteet. | Vaikea |
