@@ -22,19 +22,13 @@ Katso myös [Pong-opas](https://trac.cc.jyu.fi/projects/npo/wiki/Pong/Johdanto).
 
 ## Itse tehtävät oppaat ja harjoitteet
 
-| Opas    | Kuvaus | Mitä opit          | Vaikeustaso  |
-| ------------- |:-------------:| -----:|
+| Opas    | Kuvaus | Mitä opit  | Vaikeustaso  |
+| ------------- |:-------------:| -----:| -----:|
 | [Pong](https://trac.cc.jyu.fi/projects/npo/wiki/Pong/Johdanto)    | Yksityiskohtainen opas 1. pelin tekemiseen Jypelillä  | Fysiikkapeli, reunat, ohjaimet, tapahtumat, refaktorointi | Helppo |
 | [Tankkipeli](https://trac.cc.jyu.fi/projects/npo/wiki/tankkipeli/johdanto)  | Opit käyttämään laajemmin Jypelin tarjoamia valmispalikoita. | Valmissisällöt: tankki, aseet, räjähdykset  | Keskivaikea |
-
 | [Läpsylintu](https://trac.cc.jyu.fi/projects/npo/wiki/Lapsylintu/Vaihe1)  | Flappy Birdsin inspiroima opas | Tasohyppelypelipohjan käyttöä, animointia, ajastin, kentän lataamista tiedostosta | Keskivaikea |
-
 | [Koppi](https://trac.cc.jyu.fi/projects/npo/wiki/Koppi/Johdanto) | Naksuttele hiirellä koppeja putoavista omenoista | Hiiren käyttö pelissä | Helppo |
-
 | [Pelinkaltainen ohjelmointiharjoitus](https://github.com/juherask/jypeliharjoitus) | Pelaa peliä koodaamalla. Saatko Pacmanin maaliin? | C#-kielen perusteita, Jypelin peruskäyttöä | Helppo |
-
-
 | [Fysiikkaliitokset](https://trac.cc.jyu.fi/projects/npo/wiki/LiitostenKayttaminen)  | Hill Climb Racing tai Porrasturvat tyyppisten pelien ensimmäinen askel | Jypelin fysiikkamoottorin edistynyttä käyttöä | vaikea (ei kokonainen opas) |
 | [Ajorata](https://trac.cc.jyu.fi/projects/npo/wiki/AutoRataOhje) | Ylhäältä kuvatun autopelin ensimmäinen askel | Taulukot, segmentit | vaikea (ei kokonainen opas) |
-
 | [Tekstiseikkailu](https://trac.cc.jyu.fi/projects/npo/wiki/koodauskerho/TekstiseikkailuGUI) | Peli, jota pelataan antamalla tekstimuotoisia komentoja. | WFP (ei Jypeliä vaan peli tehdään Windows ohjelmana), mekkijonojen käsittelyä, olioajattelua, tietorakenteet. | Vaikea |
