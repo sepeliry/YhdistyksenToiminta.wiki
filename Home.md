@@ -48,12 +48,24 @@ Viikko | Pvm. | Aihe
 51 | 17.12.2014 | 15. kerhotapaaminen: kerhopelin roolitus; keskustelua ja ehdotuksia kerhopelin tekemisessä käytettävistä työkaluista, toteutustekniikoista ja tiedostomuodoista. 9 kerholaista.
  | JOULULOMA |
 2 | 7.1.2015 | 16. kerhotapaaminen: Työkalujen asentamista kirjaston läppäreille, Python-ohjelmointikielen alkeita, IPython Notebook, L-systeemit ohjelmalliseen kasvien ja puiden kasvattamiseen. Paikalla 11 kerholaista. 
+3 | 13.1.2015 | Pelikerhon kokoontuminen, aihe: Python ja L-systeemit. Paikalla 9?
+4 | 21.1.2015 | Pelikerhon kokoontuminen, aihe: Python, Kivy ja Json. Paikalla 9?
+4 | 23.-25.1.2015 | Sepeli järjesti Into Seinäjoen kanssa yhteistyössä Finnish Game Jam 2015 Seinäjoki -tapahtuman. 9 osallistujaa, 9 vierailijaa.
+5 | 28.1.2015 | Pythonin roguelike kirjastot. Keskustelua mm. rakastumisen aikaansaamisesta kysymyspatterilla (wat?:). Paikalla 5.
+6 | 4.2.2015 | Keskustelussa mm. pelikasvatus ja pelien koukuttavuus, UDP-verkkoyhteydet Pythonilla, liikkeentunnistus, C++:n referenssit ja osoittimet. Paikalla 7.
+7 | 11.2.2015 | C#/Jypeli koulutus, osa 1 : mikä on Jypeli, työkaluihin tutustumista. Paikalla 8 kerholaista.
+8 | 11.2.2015 | C#/Jypeli koulutus, osa 2 : C#-ohjelmointikielen alkeet. Paikalla 7 kerholaista?
+9 | 25.2.2015 | C#/Jypeli koulutus, osa 3 : Jypelin ominaisuudet. Paikalla 7?
+11 | 4.3.2015 | Tulevan suunnittelua, omia peliprojekteja. 7 osallistujaa.
+11 | 11.3.2015 | Blender Game Enginen peruskäyttö. Paikalla 10. 
+
+
 
 ### Tulevat 
 
 Viikko | Pvm. | Aihe
 --- | --- | ---
-TO | DO | Kirjaa
+16 | 17.4. | Sepeli ry:n ja SeAmk Devhubin Ludum Dare kickoff. Vierailuluennoitsijoita.
 
 ### Esitysosien kalvoja
 
