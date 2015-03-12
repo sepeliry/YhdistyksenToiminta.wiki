@@ -56,7 +56,7 @@ Viikko | Pvm. | Aihe
 7 | 11.2.2015 | C#/Jypeli koulutus, osa 1 : mikä on Jypeli, työkaluihin tutustumista. Paikalla 8 kerholaista.
 8 | 11.2.2015 | C#/Jypeli koulutus, osa 2 : C#-ohjelmointikielen alkeet. Paikalla 7 kerholaista?
 9 | 25.2.2015 | C#/Jypeli koulutus, osa 3 : Jypelin ominaisuudet. Paikalla 7?
-11 | 4.3.2015 | Tulevan suunnittelua, omia peliprojekteja. 7 osallistujaa.
+10 | 4.3.2015 | Tulevan suunnittelua, omia peliprojekteja. 7 osallistujaa.
 11 | 11.3.2015 | Blender Game Enginen peruskäyttö. Paikalla 10. 
 
 
