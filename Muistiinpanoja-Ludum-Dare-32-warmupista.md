@@ -54,10 +54,12 @@ Konseptitaide VS Kuvitustaide - Eri ammatteja
 Konseptitaitaiteilija myy ideoitaan ihmisille, toimivat studiossa ja saavat palkkaa
 Kuvitustaiteilija toteuttaa konseptien perusteella, yleensä freelancer, toimii kotoa, joutuu luoda maineen, joka tuo kysynnän itsensä luo saavutustensa perusteella
 
+Työ luo maineen,
 
-Työ luo maineen, 
 maine luo verkoston
+
 verkosto tuo tilaisuuksia
+
 tilaisuudet antavat toimeentulon.
 
 Digimaalaamisen aloittaminen
@@ -73,11 +75,17 @@ Valaistusta kannattaa aina testailla ja jos still-töitä on tekemässä, kannat
 
 Vaiheet:
 Clipping mask normal, Lines multiply
+
 Base normal
+
 Ambient Occlusion multiply
+
 Ambient light screen
+
 Rim light normal
+
 SSS (subsurface scattering) soft light
+
 Specular normal
 
 2D-animaatioita
@@ -91,12 +99,19 @@ Uraa aloittelevan artistin kannattaa välttää tiettyyn tyyliin sitoutumista.
 
 Kirjallisuutta/videoita:
 Digital lighting and rendering
+
 Digital painting techniques 1-6
+
 Color and Light: a guide for the realist painter
+
 Force: dynamic life drawing for animators
+
 Imaginative realism: how to paint what doesn't exist
+
 Animator's survival kit
+
 A structure of man- videosetti
+
 Youtube: Level up, Sycra, CGMasterAcademy, Proko
 
 
