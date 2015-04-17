@@ -83,7 +83,9 @@ Väripalettien käyttö
 
 Valaistusta kannattaa aina testailla ja jos still-töitä on tekemässä, kannattaa pitää kirjanpitoa siitä, missä valonlähteet ovat menossa.
 
-Vaiheet:
+------
+
+Mallin luomisen vaiheet:
 
 Clipping mask normal, Lines multiply
 
@@ -98,6 +100,8 @@ Rim light normal
 SSS (subsurface scattering) soft light
 
 Specular normal
+
+--------
 
 2D-animaatioita
 
