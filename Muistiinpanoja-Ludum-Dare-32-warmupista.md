@@ -29,12 +29,19 @@ Ympäristötaide on suurimmassa kysynnässä
 Työkalut
 
 Lehtiö – piirrä joka päivä
+
 Photoshop/gimp + piirtonäyttö tai piirtopöytä Epäv. piirtopöytä Bamboo.
+
 Illustrator tai muu vektorisofta, Adobe ostanut kaikki kilpailijat pois markkinoilta ;P
+
 Spine tai muu animointisofta
+
 Flash, Toonboom
+
 Mallinnussoftat, Maya, 3DSMax
+
 Blenderiä saatetaan käyttää pienemmissä firmoissa
+
 Hurjaa polygonien määrää voi vähentää muuttamalla 3D:mallien informaatiosisältö 2D-muotoon
 
 Designin kulku:
