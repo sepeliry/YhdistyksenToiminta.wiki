@@ -46,6 +46,7 @@ Hurjaa polygonien määrää voi vähentää muuttamalla 3D:mallien informaatios
 
 Designin kulku:
 Ehdotukset → Konseptit(piirto) → Mallit(mallinnusohjelmat)
+
 Koodarit asettavat polygonien määrälle rajat, että framerate ei putoa ajossa
 
 Konseptitaide VS Kuvitustaide - Eri ammatteja
