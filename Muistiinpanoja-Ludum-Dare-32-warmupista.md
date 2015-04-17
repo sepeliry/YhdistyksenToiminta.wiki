@@ -16,12 +16,19 @@ Epävir. Välttämättä Windows Phonea ei kannata lähestyä, jos haluaa tehdä
 Työllistyminen pelialalle artistina
 
 Monenlaiselle artistille kysyntää
+
 Rakasta pelejä ja niiden tekemistä
+
 Mieti erikoistuminen tarkkaan
+
 Portfolion tulee olla vahva, esillä esimerkiksi jossakin nettigalleriassa
+
 Ole aktiivinen
+
 Tee aina kaikki voitava
+
 Terveys ja sosiaaliset suhteet eivät ole poltettava resurssi näissä hommissa
+
 Verkostoidu, etsi tietoa muilta toimijoilta
 
 Ympäristötaide on suurimmassa kysynnässä
@@ -52,6 +59,7 @@ Koodarit asettavat polygonien määrälle rajat, että framerate ei putoa ajossa
 Konseptitaide VS Kuvitustaide - Eri ammatteja
 
 Konseptitaitaiteilija myy ideoitaan ihmisille, toimivat studiossa ja saavat palkkaa
+
 Kuvitustaiteilija toteuttaa konseptien perusteella, yleensä freelancer, toimii kotoa, joutuu luoda maineen, joka tuo kysynnän itsensä luo saavutustensa perusteella
 
 Työ luo maineen,
@@ -69,11 +77,14 @@ Käytä niitä referenssejä, jos piirrät polkupyörän ulkomuistista, menee to
 Sommittelusta:
 Käytä kultaisia leikkauksia ja kolmanneksen sääntöjä
 
-Ota viivapiirustus haltuun, jos viivapiirros ei näytä oikealta, lopputuloskin on vinksin vonksin
+Ota viivapiirustus haltuun, jos viivapiirros ei näytä oikealta, lopputuloskin on vinksin vonksin.
+
 Väripalettien käyttö
+
 Valaistusta kannattaa aina testailla ja jos still-töitä on tekemässä, kannattaa pitää kirjanpitoa siitä, missä valonlähteet ovat menossa.
 
 Vaiheet:
+
 Clipping mask normal, Lines multiply
 
 Base normal
