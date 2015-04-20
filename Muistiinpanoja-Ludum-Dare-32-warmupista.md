@@ -36,9 +36,9 @@ Epävir. Välttämättä Windows Phonea ei kannata lähestyä, jos haluaa tehdä
 * Flash, Toonboom
 
 ### 3D
-* Mallinnussoftat, Maya, 3DSMax
+* Mallinnussoftat, Maya, 3DSMax, zBrush
 * Blenderiä saatetaan käyttää pienemmissä firmoissa
-* Hurjaa polygonien määrää voi vähentää muuttamalla 3D:mallien informaatiosisältö 2D-muotoon (teksturointi)
+* Hurjaa polygonien määrää (esim. zBrushilla tuotettuna) voi vähentää muuttamalla 3D:mallien informaatiosisältö 2D-muotoon (teksturointi)
 
 ## Designin kulku (pipeline)
 
