@@ -44,11 +44,11 @@ F2P (Free to Play) = Peli on ilmainen ja sen pelaaminen on ilmaista, mutta
 
 
 === 2.1. F2Pn historia ===
-- Aivan ensimmäiset tietokonepelit olivat ilmaisia
-- Shareware = kokeile-ennenkö-ostat (esim. Doom)
-- Erit. MMO:t 90' luvulla käyttivät tilausmalleja
-- Aasiassa MMO tilausmallilla taistellaan piratismia vastaan, lisäansioita mikromaksuilla (eim. Habbo hotel).
-- Facebook 2007 toi mukanaan sosiaaliset casualpelit, joista nopeasti jalostui F2P
+* Aivan ensimmäiset tietokonepelit olivat ilmaisia
+* Shareware = kokeile-ennenkö-ostat (esim. Doom)
+* Erit. MMO:t 90-luvulla käyttivät tilausmalleja
+* Aasiassa MMO tilausmallilla taistellaan piratismia vastaan, lisäansioita mikromaksuilla (eim. Habbo hotel).
+* Facebook 2007 toi mukanaan sosiaaliset casualpelit, joista nopeasti jalostui F2P
 
 Kuuluisia F2P pelejä: Team Fortress 2 (TF2), World of Tanks (WoT), League of Legends (LoL), FarmVille, Candy Crush Saga, Clash of Clans.
 
@@ -56,165 +56,181 @@ Kuuluisia F2P pelejä: Team Fortress 2 (TF2), World of Tanks (WoT), League of Le
 	//Facebook peleistä 2-3% asiakkaista maksaa. Parhaissa tapauksissa esim. WoT jopa 30% kääntyy maksaviksi asiakkaiksi.//
 
 
-==== 2.2. F2P edut ja haasteet ====
+=== 2.2. F2P edut ja haasteet ===
 
-=== Edut: ===
-- Digitaalinen jakelu, ei välimiehiä, eli jakelukustannuksia.
-- Saavuttaa nopeammin ja paremmin entistä laajemman yleisön.
-- Ei juurikaan piratismia.
-- Joustava hinnoittelu eli ryhmille.
-- Alemmat kehityskustannukset (voidaan kokella rakentamalle ensin ns. MVP //Minimum Viable Product//)
-- Välitöntä palautetta pelaajille.
-- Ei tarvita omia palvelimia.
-- Rahat nopeasti omaan haltuun (ei välimiestä ym.) suorempaan asiakkaan kukkarolla.
+==== Edut: ====
+* Digitaalinen jakelu, ei välimiehiä, eli jakelukustannuksia.
+* Saavuttaa nopeammin ja paremmin entistä laajemman yleisön.
+* Ei juurikaan piratismia.
+* Joustava hinnoittelu eli ryhmille.
+* Alemmat kehityskustannukset (voidaan kokella rakentamalle ensin ns. MVP //Minimum Viable Product//)
+* Välitöntä palautetta pelaajille.
+* Ei tarvita omia palvelimia.
+* Rahat nopeasti omaan haltuun (ei välimiestä ym.) suorempaan asiakkaan kukkarolla.
 
-=== Haasteet: ===
-- Laatuvaatimukset kasvaa jatkuvasti kilpailun koventuessa: kallimpaa kehittää.
-- Pelaajat saattavat nopeasti hylätä pelin.
-- Ylläpito on kallista... ja jatkuvaa.
-- Peli elää verkossa, joten sitä tulee seurata 24/7.
-- Tasapainoilu pelisuunnittelun ja ansaintakuvioiden kanssa.
-- Virtuaalitaloudet ovat kaoottisia ja vaikeita hallita ja ennakoida.
-- Hakkerointiongelma (joku niksi/bugi/reikä saattaa romuttaa pelikokemuksen).
-- Jakelupalvelut (Steam ym.) ottavat siivun (tyypillisesti 30%).
+==== Haasteet: ====
+* Laatuvaatimukset kasvaa jatkuvasti kilpailun koventuessa: kallimpaa kehittää.
+* Pelaajat saattavat nopeasti hylätä pelin.
+* Ylläpito on kallista... ja jatkuvaa.
+* Peli elää verkossa, joten sitä tulee seurata 24/7.
+* Tasapainoilu pelisuunnittelun ja ansaintakuvioiden kanssa.
+* Virtuaalitaloudet ovat kaoottisia ja vaikeita hallita ja ennakoida.
+* Hakkerointiongelma (joku niksi/bugi/reikä saattaa romuttaa pelikokemuksen).
+* Jakelupalvelut (Steam ym.) ottavat siivun (tyypillisesti 30%).
 
-- Core loop oltava kunnossa. Eli se, minkä ympärillä peli pyörii:
+* Core loop oltava kunnossa. Eli se, minkä ympärillä peli pyörii:
 kuva: http://blog.soom.la/2013/10/game-design-patterns-for-mobile-f2p.html
 
-==== 2.3. F2P ominaispiirteitä ====
+=== 2.3. F2P ominaispiirteitä ===
 
-- Software as a service.
-	- Jatkuva beta, aina muutoksessa
-	- Pelaajat pitää vakuuttaa joka päivä
-- Monitaustaiseia pelaajia / pelaajaryhmi'
-- Metriikkapohjaista
-	- Kaikki toiminnot tallennetaan
-	- ja tätä tietoa analysoidaan ja pelia säädetään sen mukaan
-- Hyvin kilpailtu markkina
-	- Villit päivät ohi
-	- Pelaajat tietävät jo varoa ja pitää kukkarostaan kiinni
+* Software as a service.
+	* Jatkuva beta, aina muutoksessa
+	* Pelaajat pitää vakuuttaa joka päivä
+* Monitaustaiseia pelaajia / pelaajaryhmi'
+* Metriikkapohjaista
+	* Kaikki toiminnot tallennetaan
+	* ja tätä tietoa analysoidaan ja pelia säädetään sen mukaan
+* Hyvin kilpailtu markkina
+	* Villit päivät ohi
+	* Pelaajat tietävät jo varoa ja pitää kukkarostaan kiinni
 
-=== F2P tyypit ===
+==== F2P tyypit ====
+----
 **Casual ↔ Social ↔ Core ↔ Hardcore** 
+----
 Mobiili ↔ weppi ↔ konsoli ↔ PC  (tai jokseenkin näin)
+----
 
 **Casual:** Suuren yleisön pelit. In app purchases.
+
 **Social:** Virtuaaliekonomia, kolikot ja käteinen
 	Pelimekaniikan kautta tuloja.
+
 **Core:** Pikkupelien ja "Oikeiden pelien" välimaastossa
 	Monimutkaisemmat pelimekaniikat,
 	kilpailullisempaa kavereiden kesken,
 	niche genre massamarkkinoilla.
+
 **Hardcore: **Tosipelaajien pelit
 	Sosiaalista toimintaa (klaanit), kilpailuja, liigat yn.
 	Äänekkäät pelaajat
 	Pay-to-win vs. Free-to-win (usein maksamalla ei tulisi saada ylivoimaistaetua) 
 
+
 **Toinen taksonomia (luokittelutapa) Aki Järvinen: Shallow vs. Core**
+
 **Shallow model:** Yksinkertaiset, ei virtuaalirahaa, paywall. Tuottava jos paljon latauksia.
+
 **Core model:** Pitkäaikainen asiakas jota halutaan palvella.
 
-=== Offline progress mechanics ===
+==== Offline progress mechanics ====
 **Eli miten peli etenee kun et pelaa.**
-- Appointment: kaikki vie aikaa, pitää odotella, että jutut valmistuu
-- Energy: kaikki vie energiaa, jota kertyy hiljalleen (esim joka päivä joku tietty rajattu määrä toimintoja)
+
+* Appointment: kaikki vie aikaa, pitää odotella, että jutut valmistuu
+* Energy: kaikki vie energiaa, jota kertyy hiljalleen (esim joka päivä joku tietty rajattu määrä toimintoja)
+
 Mikromaksuilla voidaan tyypillisesti poistaa odottelua (hetivalmis) tai saada lisää energiaa.
 
-==== 2.4. Kolme pelikehittäjän ajatusmallia (mindset) ====
+=== 2.4. Kolme pelikehittäjän ajatusmallia (mindset) ===
 
-* Retail mindset "Teen mahrottoman hyvän pelin, se kyllä myy."
-* Tilausajatusmalli "Tehdään hyvä pelikokemus, jotta pelaajat jaksaa pelata. Samoin uusi sisältöä tarvitaan, joten miten kasvatan peliä"
-* F2P mindset: Ekan pelin kokemus on huipputärkeä, mutta myös pelin sisällön kasvatus (pelattavan pelin jatkaminen lisäsisällöllä) ja pelissä tehtävät ostokset keskiössä.
+* **Retail mindset:** "Teen mahrottoman hyvän pelin, se kyllä myy."
+* **Tilausajatusmalli:** "Tehdään hyvä pelikokemus, jotta pelaajat jaksaa pelata. Samoin uusi sisältöä tarvitaan, joten miten kasvatan peliä"
+* **F2P mindset:** Ekan pelin kokemus on huipputärkeä, mutta myös pelin sisällön kasvatus (pelattavan pelin jatkaminen lisäsisällöllä) ja pelissä tehtävät ostokset keskiössä.
+
 
 **F2P mindset -> "The ARM Funnel" (Aquisition, Retention, Monetization)**
+
 kuva: http://www.adweek.com/socialtimes/how-lessons-learned-in-social-will-give-you-a-head-start-in-mobile/88692
-	- Jos pelaajat putoavat heti peliä kokeiltuaan, mietitään pelikokemusta uudelleen. Esim. vähemmän mainoksia ja turhan tyrkytystä - enemmän pelattavaa.
-	- Jos pelaajia ja erityisesti maksavia pelaajia tulee lisää ja peli tuottaa, ei muuta kuin lisää rahaa markkinointiin. Liiketoimintamalli ja palvelukonsepti toimii.
+	* Jos pelaajat putoavat heti peliä kokeiltuaan, mietitään pelikokemusta uudelleen. Esim. vähemmän mainoksia ja turhan tyrkytystä * enemmän pelattavaa.
+	* Jos pelaajia ja erityisesti maksavia pelaajia tulee lisää ja peli tuottaa, ei muuta kuin lisää rahaa markkinointiin. Liiketoimintamalli ja palvelukonsepti toimii.
 
 
-==== 2.5. Case study Candy Crush ====
+=== 2.5. Case study Candy Crush ===
 (Ei muistiinpanoja. Vastaavia analyysejä löytyy netistä)
 Huomio: voi lähetellä kaverille juttuja (elämiä). Tässä on ideana sekin, että edistyneelle pelaajalle jotkut asiat ei ole enää arvokkaita. -> sosiaalisuus, puskaradio jne.
 
-==== 2.6. Maksavien asiakkaiden kategoriat ====
+=== 2.6. Maksavien asiakkaiden kategoriat ===
 
-**Valaat** 10% Tuottavat suurimman osan tulosta. Käyttävät paljon rahaa peliin.
-**Delfiinit** 40% Käyttävät kyllä rahaa, mutta eivät huomattavia määriä.
-**Pikkukalat** 50% Käyttävät tuskin lainkaan, pelaavat pääasiassa ilmaiseksi.
+* **Valaat** 10% Tuottavat suurimman osan tulosta. Käyttävät paljon rahaa peliin.
+* **Delfiinit** 40% Käyttävät kyllä rahaa, mutta eivät huomattavia määriä.
+* **Pikkukalat** 50% Käyttävät tuskin lainkaan, pelaavat pääasiassa ilmaiseksi.
 
 Myös pikkukaloilla funktio: asiakasmäärä, yhteisö, viraalisuus, palaute, mainostaminen, ovat tärkeitä, joten kaikki asiakasryhmät tulee huomioida.
 
-===== 3. Virtuaalitaloudet =====
+== 3. Virtuaalitaloudet ==
 Haastavaa erit. F2P peleissä
-- Creating value
-- Delivering value
-- Capturing value
-- ...
+* Creating value
+* Delivering value
+* Capturing value
+* ...
 
-==== 3.1. Coins vs. Cash ====
+=== 3.1. Coins vs. Cash ===
 **Coins:** perusasioiden ostaminen, sitouttaa
-- Saat ilmaiseksi kun pelaat
-- Voidaan kiertää vedonlyöntilakeja 
-- Ikinä ei saisi sallia tämän muuttamista kovaksi rahaksi (Cash)
+* Saat ilmaiseksi kun pelaat
+* Voidaan kiertää vedonlyöntilakeja 
+* Ikinä ei saisi sallia tämän muuttamista kovaksi rahaksi (Cash)
  
 **Cash: **ekstrajuttujen ostot
-- Ostetaan oikealla rahalla
-- Tällä myös ostetaan premium sisällöt
-- Voidaan muuttaa pehmorahaksi (Coins)
-- Voidaan myös ostaa lahjoja, joita voi antaa muille
+* Ostetaan oikealla rahalla
+* Tällä myös ostetaan premium sisällöt
+* Voidaan muuttaa pehmorahaksi (Coins)
+* Voidaan myös ostaa lahjoja, joita voi antaa muille
 
 Pelin sisällä nämä voivat olla teemaan sidottuja juttuja, kuten jalokiviä, kultaa jne.
 
 "Cash" mahdollistaa pienet ostokset, kun esim 10 dollarilla saa 100 Cashiä, jolloin pelin sisällä voidaan tehdä vaikka vain 10 Cashin ostoksia ilman, että tuotto menisi esim. luottokorttiyhtiöiden kuluihin.
+
 "Cash" myös (tarkoituksella) hämärtää rahan arvoa. Mitä enemmän ostat, sitä enemmän säästät. Jotain merkitystä voi olla myös tileille unohdetulla cashillä, eli sellainen määrä millä et enää saa ostaa sitä mitä haluat, jolloin se jää roikkumaan. Tosimaailman raha on kuitenkin jo peliyhtiön taskuissa.
 
-==== 3.2. Sinks+Sources ====
-**Source =** mistä rahaa tulee (in game, off game = mainokset, kyselyt ym)
-Mudflation. Virtuaalitalouden Inflaatio, eli virtuaalirahan ja muun omaisuuden arvo pienenee kun peli kehittyy ja siihen lisätään uutta "parempaa" sisältöä (erit. MMOt)
-**Sink =**  minne rahaa menee
+=== 3.2. Sinks+Sources ===
+* **Source =** mistä rahaa tulee (in game, off game = mainokset, kyselyt ym)
+* Mudflation. Virtuaalitalouden Inflaatio, eli virtuaalirahan ja muun omaisuuden arvo pienenee kun peli kehittyy ja siihen lisätään uutta "parempaa" sisältöä (erit. MMOt)
+* **Sink =**  minne rahaa menee
 
 Virtuaaliroju on yksi sink. Sillä on kuitenkin oltava pelaajalle //jotain// arvoa:
-- Content
-- Convenience (aikarajojen ohitus)
-- Competetive advantage 
-- Customization
-- Consumables
+* Content
+* Convenience (aikarajojen ohitus)
+* Competetive advantage 
+* Customization
+* Consumables
 
 **Virtuaalitavaroiden myynti on myös kokemuksen myyntiä:**
+
 Uskomukset->Motivaatio->Odotukset->Visualisointi->Ostos->Realization (saa tekemään uudelleen)
 
-==== 3.3. Segmentation and Differentiation (asiakasryhmät ja eriyttäminen) ====
+=== 3.3. Segmentation and Differentiation (asiakasryhmät ja eriyttäminen) ===
 Eri käyttäjäryhmille ja pelitavoille omat tuotteensa. Segmentointi ja eryttäminen voi kuitenkin räjähtää käsiin, jolloin virtuaalisälää on liikaa.
 
 PvP (player vs. player) peleissä maksamalla ei saisi saada liikaa etua. 
-- Karkottaa ilmaispelaajat
+* Karkottaa ilmaispelaajat
 PvE (player vs. environment) taitoelementti häviää
-	- Kultaiset strategiat löydetään nopeasti
-- Pelaajat voivat myydä tavaraa tosimaailmassa 
-- Liian löysä ekonomia on vaikea korjata
+	* Kultaiset strategiat löydetään nopeasti
+* Pelaajat voivat myydä tavaraa tosimaailmassa 
+* Liian löysä ekonomia on vaikea korjata
 
-==== 3.4. Keinoja virtuaaliekonomian tasapainon palauttamiseksi ====
-- Virtuaalihyödykkeet kuluvat (aika, käyttökerrat).
-- Hyödyt ovat epäsuoria.
-- XP boosterit (maksamalla eteneminen pelissä) eivät näyttäydy muille pelaajille huijaamisena. Maksamalla edennyttä ei erota pelaamalla edenneestä.
-- Vasta-aseet, jolla heikennetään ylivoimaiseksi osoittautuneita virtuaalihyödykkeitä.
-- Suunnittelemalla tradeoffit (ei kaikilla tavoilla hyviä virtuaalituotteita).
-- Hyödykkeen käyttö vaatii taitoa. Se esim. voi avata uusia mahdollisuuksia strategiaan ja taktiikkaan, mutta niiden käyttöönotto vaatii taitoa ja perehtyneisyyttä.
+=== 3.4. Keinoja virtuaaliekonomian tasapainon palauttamiseksi ===
+* Virtuaalihyödykkeet kuluvat (aika, käyttökerrat).
+* Hyödyt ovat epäsuoria.
+* XP boosterit (maksamalla eteneminen pelissä) eivät näyttäydy muille pelaajille huijaamisena. Maksamalla edennyttä ei erota pelaamalla edenneestä.
+* Vasta-aseet, jolla heikennetään ylivoimaiseksi osoittautuneita virtuaalihyödykkeitä.
+* Suunnittelemalla tradeoffit (ei kaikilla tavoilla hyviä virtuaalituotteita).
+* Hyödykkeen käyttö vaatii taitoa. Se esim. voi avata uusia mahdollisuuksia strategiaan ja taktiikkaan, mutta niiden käyttöönotto vaatii taitoa ja perehtyneisyyttä.
 
-===== 4. Tutkimusesimerkkejä =====
+== 4. Tutkimusesimerkkejä ==
 Janne esitteli mielenkiintoisia Suomessa tehtyä tutkimusta luennon aiheesta. Olen yrittänyt kaivaa linkin alkuperäiseen julkaisuun nähin kaikkiin.
 
-==== 4.1. Asenteet virtuaalihyödykkeitä kohtaan (Hamari 2015) ====
+=== 4.1. Asenteet virtuaalihyödykkeitä kohtaan (Hamari 2015) ===
 //J Hamari. Why Do People Buy Virtual Goods? Attitude towards Virtual Good Purchases versus Game Enjoyment.  International Journal of Information Management 35 (3), 299–308//
 http://people.uta.fi/~kljuham/2015-hamari-why_do_people_buy_virtual_goods.pdf
 
 **Mitkä vaikuttaa ostointentioon eri tyyppisissä peleissä?**
+
 **Miksi ihmiset maksavat virtuaalihyödykkeistä?**
 
 * Jos tykkäät pelistä, et aio maksaa. Ihan järkevää. Toisaalta mitä enemmän pidät, sitä pidempään haluat pelata.
 * Sosiaalisissa peleissä se, että miten kaveripiiri suhtautuu ennustaa ostohalukkuutta. Yksinpeleissä taas oma asennoituminen virtuaalihyödykkeiden ostamiseen.
 
-==== 4.2. Facebook-pelien tyypilliset pelattavuusongelmat ====
+=== 4.2. Facebook-pelien tyypilliset pelattavuusongelmat ===
 //Paavilainen, J., Alha, K., & Korhonen, H. (2012). Exploring playability of social network games. In Advances in Computer Entertainment (pp. 336-351). Springer Berlin Heidelberg.//
 
 12 FB peliä. 58 tutkimushenkilöä. 614 kirjattua ongelmaa.
@@ -223,7 +239,7 @@ http://people.uta.fi/~kljuham/2015-hamari-why_do_people_buy_virtual_goods.pdf
 
 **Muut murheet:** Ekat 6 liittyivät pelien käytettävyyteen, eli pelit olivat monimutkaisia ja sekavia käyttää, niiden kuvakkeet eivät olleet havainnollsia, ohjeita oli huonosti saatavilla. 
 
-==== 4.3. Developer Insights from developing F2P games ====
+=== 4.3. Developer Insights from developing F2P games ===
 //Tästä vasta käsittääkseni valmistellaan julkaisua, joka kiteyttää devaajien parhaat ideat hyvälle F2P pelille.//
 
 14 Suomalaista pelinkehittäjää. 1-20 v. kokemusta. Johtajia, devaajia, suunnittelijoita. 10 F2P pelien parissa työskennellyttä. 6 rahapelien kanssa (osa siis molempien).
@@ -233,7 +249,7 @@ http://people.uta.fi/~kljuham/2015-hamari-why_do_people_buy_virtual_goods.pdf
 * Epäeettiset pay-to-win ym. mallit tuomittiin kuitenkin yleiesti.
 * Hyvä pelikemus ei ole enää keskiössä? Pelejä suunnitellaan liikaa "raha edellä".
 * Eettiset kysymykset, esim valaat eivät ole välttämättä rikkaita, vaan lapsia tms. jotka käyttävät liikaa rahaa peliin. Heikkojen riistäminen.
-* Hyvä pelisuunnittelu kaiken pohjalla - aivan kuten aina ennekin.
+* Hyvä pelisuunnittelu kaiken pohjalla * aivan kuten aina ennekin.
 
 **Vältettävät jutut F2P peleissä:**
 * Voimakas tyrkyttäminen (ahneus suunnitelussa)
@@ -256,21 +272,21 @@ http://people.uta.fi/~kljuham/2015-hamari-why_do_people_buy_virtual_goods.pdf
 * Kaikkien pelaajien tulee kokea saavan arvoa ostoksillaan
 * Avoin kysymys: miten tätä arvoa voi myydä pelaajalle?
 
-===== Yhteenveto: =====
+== Yhteenveto: ==
 **Pelisuunnittelu olennaista:**
-	- Kuinka saada pelaajia
-	- Kuinka vangita pelaajat
-	- Kuinka saada rahaa pelaajilta
+	* Kuinka saada pelaajia
+	* Kuinka vangita pelaajat
+	* Kuinka saada rahaa pelaajilta
 
 F2P ytimessä turhautuminen ja nautinto ... ja hyvä pelikokemus
 
-===== Q/A: =====
-Q: Onko F2P yleisin pelien ansaintamalli?
-A: MMO tilausmalli silti aika suosittu, joskin aika usein kääntyvät F2Phen.
+== Q/A: ==
 
-Q: Mitä vahtoehtoja F2P:lle on:
-A: Early-Access, joukkorahouitus, lahjoitukset. Early access hakee muotoaan. Kuinka valmis pelin tulee olla, jotta sitä voi jaella? 
+* Q: Onko F2P yleisin pelien ansaintamalli?
+* A: MMO tilausmalli silti aika suosittu, joskin aika usein kääntyvät F2Phen.
 
-Q: ...peliyhteisöistä keskustelua...
-A: Foorumeilla pelaajien tekemät ehdotukset: voidaan tarkistaa näyttääkö data samaa ja toimia sen mukaan.
+* Q: Mitä vahtoehtoja F2P:lle on:
+* A: Early-Access, joukkorahouitus, lahjoitukset. Early access hakee muotoaan. Kuinka valmis pelin tulee olla, jotta sitä voi jaella? 
 
+* Q: ...peliyhteisöistä keskustelua...
+* A: Foorumeilla pelaajien tekemät ehdotukset: voidaan tarkistaa näyttääkö data samaa ja toimia sen mukaan.
