@@ -1,7 +1,3 @@
-Content-Type: text/x-zim-wiki
-Wiki-Format: zim 0.4
-Creation-Date: 2015-05-09T14:02:34+03:00
-
 ====== Ansaintamallit ======
 Created lauantai 09 toukokuu 2015
 
