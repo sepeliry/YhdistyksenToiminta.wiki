@@ -95,29 +95,25 @@ kuva: http://blog.soom.la/2013/10/game-design-patterns-for-mobile-f2p.html
 	* Pelaajat tietävät jo varoa ja pitää kukkarostaan kiinni
 
 ==== F2P tyypit ====
-----
+
 **Casual ↔ Social ↔ Core ↔ Hardcore** 
-----
+
 Mobiili ↔ weppi ↔ konsoli ↔ PC  (tai jokseenkin näin)
-----
 
-**Casual:** Suuren yleisön pelit. In app purchases.
-
-**Social:** Virtuaaliekonomia, kolikot ja käteinen
+* **Casual:** Suuren yleisön pelit. In app purchases.
+* **Social:** Virtuaaliekonomia, kolikot ja käteinen
 	Pelimekaniikan kautta tuloja.
-
-**Core:** Pikkupelien ja "Oikeiden pelien" välimaastossa
+* **Core:** Pikkupelien ja "Oikeiden pelien" välimaastossa
 	Monimutkaisemmat pelimekaniikat,
 	kilpailullisempaa kavereiden kesken,
 	niche genre massamarkkinoilla.
-
-**Hardcore: **Tosipelaajien pelit
+* **Hardcore: **Tosipelaajien pelit
 	Sosiaalista toimintaa (klaanit), kilpailuja, liigat yn.
 	Äänekkäät pelaajat
 	Pay-to-win vs. Free-to-win (usein maksamalla ei tulisi saada ylivoimaistaetua) 
 
 
-**Toinen taksonomia (luokittelutapa) Aki Järvinen: Shallow vs. Core**
+===== Toinen taksonomia (luokittelutapa) Aki Järvinen: Shallow vs. Core =====
 
 **Shallow model:** Yksinkertaiset, ei virtuaalirahaa, paywall. Tuottava jos paljon latauksia.
 
