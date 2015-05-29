@@ -36,7 +36,7 @@ Viikko | Pvm. | Aihe
 42 | 15.10.2014 | 7. kerhotapaaminen: Syyslomaviikko. Avointa keskustelua.
 43 | 22.10.2014 | 8. kerhotapaaminen: Versionhallintakoulutus ([kalvot](https://github.com/sepeliry/Pelikerho/raw/master/Kalvot/5svn.pdf)). Pelilukupiirin avaus Amnesia Fortnight 2014 pelidokumenttisarjalla. Paikalla n. 15 kerholaista.
 44 | 29.10.2014 | 9. kerhotapaaminen: Blender-vinkkejä, avointa keskustelua mm. roguelikeistä. Paikalla 10 kerholaista.
-45 | 5.11.2014 | 10. kerhotapaaminen: Keskustelua kerhon peliprojektista ja Timo Kellomäen (TTY) pitämä vierailu[[Luento pelitekoälystä]].
+45 | 5.11.2014 | 10. Vierailuluento: Timo Kellomäen (TTY) pitämä vierailu[[Luento pelitekoälystä]]. Myös keskustelua kerhon peliprojektista. Paikalla n. 20 henkeä.
 45 | 6.11.2014 | Pelikerho isännöi yhdessä Sedun kanssa Microsoftin Azure-pilvipalvelukoulutusta. Koulutuksessa oli 35 henkeä, joista n. 5 oli kerholaisia.
 46 | 12.11.2014 | 11. kerhotapaaminen: Peli-idea jamit, jossa syntyi 4 uutta [peli-ideaa](Peli-ideakilpailu-syksyllä-2014) kerhon peli-idea kilpailuun. Lisäksi keskustelua eri markkinaraoista peleille ja muustakin.
 46 | 14.11.2014 | Pelipaja kirjastolla: Osana kansallista pelipäivää kerho oli pitämässä kirjastolla Pelipajaa, jossa osallistujat saivat kokeilla pelien tekemistä eri työkaluilla. Paikalla kävi noin 10 peleistä kiinnostunutta, joista porukka 10-14v poikia innostui tekemään useammankin pelin.
@@ -54,18 +54,20 @@ Viikko | Pvm. | Aihe
 5 | 28.1.2015 | Pythonin roguelike kirjastot. Keskustelua mm. rakastumisen aikaansaamisesta kysymyspatterilla (wat?:). Paikalla 5.
 6 | 4.2.2015 | Keskustelussa mm. pelikasvatus ja pelien koukuttavuus, UDP-verkkoyhteydet Pythonilla, liikkeentunnistus, C++:n referenssit ja osoittimet. Paikalla 7.
 7 | 11.2.2015 | C#/Jypeli koulutus, osa 1 : mikä on Jypeli, työkaluihin tutustumista. Paikalla 8 kerholaista.
-8 | 11.2.2015 | C#/Jypeli koulutus, osa 2 : C#-ohjelmointikielen alkeet. Paikalla 7 kerholaista?
-9 | 25.2.2015 | C#/Jypeli koulutus, osa 3 : Jypelin ominaisuudet. Paikalla 7?
+8 | 18.2.2015 | C#/Jypeli koulutus, osa 2 : C#-ohjelmointikielen alkeet. Paikalla 7 kerholaista?
+9 | 25.2.2015 | C#/Jypeli koulutus, osa 3 : Jypelin ominaisuudet. Paikalla n. 7
 10 | 4.3.2015 | Tulevan suunnittelua, omia peliprojekteja. 7 osallistujaa.
-11 | 11.3.2015 | Blender Game Enginen peruskäyttö. Paikalla 10. 
+11 | 11.3.2015 | Koulutus: Blender Game Enginen peruskäyttö. Paikalla 10. 
+13 | 25.3.2015 | Pelikerhon kokoontuminen, aihe: Kerhopeli KanjiQuestin prototyypin esittely, tehtävien jakoa ja tulevan suunnittelua. n. 7 osallistujaa.
+14 | 1.4.2015 | Pelikerhon kokoontuminen, aihe: Kerhopeli KanjiQuest ja rahoituksen hankkiminen pelille. 7 kerholaista paikalla.
+15 | 8.4.2015 | Pelikerhon kokoontuminen, aihe: Ruudukkokenttäeditori Tiled ja merkkikartan generointi kerhopeli KanjiQuestiin. n. 7 kerholaista.
+16 | 17.4.2015 | Luentoja osana SeAMK Devhubin ja Into Seinäjoen Ludum Dare 32 Warmup -tilaisuutta: Vieraina Tony Kihlberg ja Antti Isosomppi (Colossal Order -pelitalo, Tampere) kertoivat millaista on olla graafisen alan asiantuntija pelialalla ja mitä taitoja ja valmiuksia se vaatii. Myös esitykset alueen pelikehitystoiminnasta ja pelien tekemisestä. n. 40 osallistujaa.
+16 | 18.-19.4.2015 | Ludum Dare 32 pelijamit, jotka järjestettiin yhdessä SeAMK Devhubin kanssa Framilla. n. 20 osallistujaa.
+17 | 22.4.2015 | Pelikerhon kokoontuminen, aihe: Seinäjoen Ludum Dare 32 tapaamisessa syntyneiden pelien esittelyä. Keskustelua ruudukkokentistä ja pelitekoälystä (tilakoneet). Paikalla 7 kerholaista.
+19 | 6.5.2015 | Pelikerhon kokoontuminen, aihe: Kanji Questin ruudukkokenttä, Tiled-kartanpiirto-ohjelma ja RLFL Python-modulin kääntäminen. Keskustelussa mm. "flash cards". 10 kerholaista.
+21 | 20.5.2015 | Vierailuluento pelien ansaintamalleista. Pitäjänä Janne Paavilainen (Tampereen yliopisto). Noin 12 kuulijaa.
+22 | 29.5.2015 | Sepeli ry:n kevätkokous, Kampusranta.
 
-
-
-### Tulevat 
-
-Viikko | Pvm. | Aihe
---- | --- | ---
-16 | 17.4. | Sepeli ry:n ja SeAmk Devhubin Ludum Dare kickoff. Vierailuluennoitsijoita.
 
 ### Esitysosien kalvoja
 
