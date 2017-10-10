@@ -1,16 +1,21 @@
 Tervetuloa Sepeli ry:n Pelikerhon wikiin!
 
 ## Tietoa kerhosta
-Pelikerho on Seinäjoella toimiva digitaalisten pelien kehitykseen keskittynyt ja pelialasta kiinnostuneita yhteenkokoava harrastuskerho. Kokoonnumme joka viikko Seinäjoen kaupunginkirjastolla ja toimimme Seinäjoen alueella pelialan paikallisena osaamiskeskittymänä ja viimeisimmän alaa koskevan tiedon ja osaamisen välittäjänä. Tarjoamme Kansalaisopiston peliohjelmointikurssin suorittaneille mahdollisuuden jatkaa vasta aloitettua peliohjelmoitiharrastusta ja auttaa kerholaisia saattamaan kehittämänsä pelit muiden kokeiltavaksi ja lopulta markkinoille. Kerhon toiminta toivottavasti aikanaan synnyttää alueelle pelialan yrittäjyyttä ja sen verkostoja.
+Pelikerho on Seinäjoella toimiva digitaalisten pelien kehitykseen keskittynyt ja pelialasta kiinnostuneita yhteenkokoava harrastuskerho. Kokoonnuimme 2014-2015 joka viikko Seinäjoen kaupunginkirjastolla ja toimimme Seinäjoen alueella pelialan paikallisena osaamiskeskittymänä ja viimeisimmän alaa koskevan tiedon ja osaamisen välittäjänä. Tavoite oli tarjota Kansalaisopiston peliohjelmointikurssin suorittaneille mahdollisuuden jatkaa vasta aloitettua peliohjelmoitiharrastusta ja auttaa kerholaisia saattamaan kehittämänsä pelit muiden kokeiltavaksi ja lopulta markkinoille. Kerhon toimnnan tavoitteena on synnyttää aikanaan alueelle pelialan yrittäjyyttä ja sen verkostoja.
+
+Sepeli ry uudelleenkäynnisti pelikerhon kesällä 2017 - tällä kertaa kahden nuoren kesätyöntekijän voimin. Pelikerhossa käytiin läpi C#-ohjelmointikielen alkeita, 3D-mallintamista Blenderillä, pelien tekemistä Unity-pelimoottorilla, Blender Game Enginellä sekä Construct 3:lla. Kerhossa oli vierailijaluennoitsijana Eemeli Jokiperä kertomassa pelimusiikin tuottamisesta. Sepeli järjesti kesän aikana myös kolme tapahtumaa. Kahdet pelijamit sekä peliprojektien esittelyillan yhden kerhopäivän yhteydessä.
+
+Kaikki sepelikesän 2017 sosiaalisen median julkaisut löytyvät tagillä #sepelikesa Facebookista, Instagramista sekä Twitteristä. Kesän 2017 aikana tuotetut opetusmateriaalit ovat vapaasti käytettävissä esimerkiksi itseopiskeluun. Materiaalit löydät täältä: https://sepeliry.github.io/
 
 ## Työkalut pelien tekemiseen 
 ### Työkalut, joille saa ohjaajalta tukea
 * [Jypeli](Jypeli)-pelinkehityskirjasto 2D pelien koodaamiseen C#-kielellä ja sen käyttöohjeen virkaa ajava Jyväskylän Yliopiston Tietotekniikan laitoksen [Nuorten peliohjelmointikurssin materiaali](https://trac.cc.jyu.fi/projects/npo).
 * Avoimen lähdekoodin 3D-mallinnustyökalu [Blender](http://www.blender.org/), sen pelimoottori [BGE](http://wiki.blender.org/index.php/Doc:2.6/Manual/Game_Engine) ja näiden käyttöön tutustuttava [johdantokurssi 3D-pelien tekemiseen](http://j.mp/sjk3dpk)
+* [Unity](https://unity3d.com/), joka on ammattilaistenkin käyttämä suosittu pelimoottori ja graafinen kehitysympäristö. Sillä voi tehdä sekä 2D-, että 3D-pelejä. Unity tukee lähes kaikkia suosituimpia alustoita mobiilista, PC:iden kautta konsoleihin. Skriptaamiseen voi käyttää Javascriptiä, C#:ää tai Python vaikutteista Boo-kieltä.
+* [Construct3](https://www.construct.net/fi) on pelinkehitystyökalu, jonka kanssa ei tarvitse koodata. Sen sijaan pelit rakennetaan raahaamalla ja pudottamalle erilaisia pelielementtejä. 
 
 ### Työkalut, joista kerholaisilla on kokemusta
 * [GameMaker](https://www.yoyogames.com/studio) on pitkään olemassaollut ja aktiivisesti kehitetty graafinen työkalu pelien tekemiseen. Pelejä voi rakentaa raahaa-pudota menetelmällä tai sitten kirjoittamalla skriptejä GameMakerin omalla ohjelmoitikielellä. Jussin osaaminen on vanhentunutta, joten kannattaa kysyä suoraan [Ari](ariluoma.net )lta apua.
-* [Unity](http://unity3d.com/) ammattimaiseen pelien tekemiseen tarkoitettu 3D-pelimoottori ja graafinen kehitysympäristö. Skriptaamiseen voi käyttää Javascriptiä, C#:ää tai Python vaikutteista Boo-kieltä. Kerholaisista Antti tietää tästä kenties eniten. 
 * [Adventure Game Studio](http://www.adventuregamestudio.co.uk/) graafinen pelinkehitystyökalu osoita-ja-naksauta (eng. //point-and-click//) seikkailupelien tekemiseen. Kysy Ramilta apua.
 * [Pygame](http://www.pygame.org) ohjelmointikirjasto pelien tekemiseen Python-ohjelmontikielellä. Keskivaikea, sillä Pygame ei sisällä kokonaista pelimoottoria, vaan se pitää toteuttaa itse. Jussi tuntee PyGamen jotenkuten.
 * [PySide](http://qt-project.org/wiki/PySide) Qt-kirjaston ohjausta Python-ohjelmointikielellä (ja QML:llä). Soveltuu myös 2D-pelien tekemiseen. Parhaiten PySiden kanssa auttaa [dokumentaatio](https://pyside.github.io/docs/pyside/). Läsnäolevista orgaanisista elämänmuodoista [Pekka](https://github.com/Blastra) pystyy mahdollisesti neuvomaan ratkaisun äärelle.
@@ -22,7 +27,37 @@ Pelikerho on Seinäjoella toimiva digitaalisten pelien kehitykseen keskittynyt j
 
 ## Tapaamiset ja toiminta
 
-### Menneet 
+### Tapaamiset 2017
+| Pvm.  | Aihe | Osallistujamäärä |
+| ------------- | ------------- | ------------- |
+| 26.6.  | Kerhon aloituspäivä. Aloitettiin C#-ohjelmoinnilla. Käytiin muuttujat, operaattorit, hieman tyyppimuunnoksia, tulostamista sekä syötteen tallentamista  | 22 |
+| 27.6.  | Käytiin läpi Blenderissä 3D-näkymässä liikkumista, objektien liikuttamista, luomista ja muokkaamista Edit Modessa. Kerholaiset tekivät kuusen ja lehtipuun.  | 16 |
+| 28.6.  | C#-ohjelmointia. Opetettiin if-lauseet, else ja else if. Osa kerholaisista jatkoi 3D-mallintamista.  | 14 |
+| 29.6.  | Blenderissä kerholaiset tekivät omaan tahtiinsa 3D-pelimaailmaa  | 9 |
+| 30.6.  | Kerholaiset tekivät omaa peliänsä Unityllä  | 9 |
+| 4.7.  | Jatkettiin Unity peliä kerholaisten kanssa  | 13 |
+| 6.7.  | Kerhossa käytiin läpi hieman lisää ohjelmointia, mutta kerholaisten pyynnöstä annoimme kaikkien tehdä sitä mitä haluaa. Useat halusivat jatkaa Blenderiä ja osa teki vielä omaa peliänsä.  | 7 |
+| 11.7.  | Kerhossa käytiin läpi Blenderiä. Luotiin ihmishahmo, piirrettiin tekstuurit ja luotiin siitä animaatio. Pyysimme kerholaisia täyttämään palautekyselyn ja jaoimme heille valokuvaamislupalaput.  | 8 |
+| 13.7.  | Kerholaisten kanssa jatkettiin Blenderissä ihmishahmon tekemistä tekstuurien piirtämistä sekä animointia.  | 7 |
+| 18.7.  | Kerholaisille näytettiin 2D Infinite Scroller pelin tekeminen.  | 6 |
+| 20.7.  | Kerholaisten kanssa käytiin läpi Infinite Scrollerin tekoa Unityllä. Kyseltiin, miten haluavat jatkaa ja suurin osa halusi 3D-mallintaa  | 4 |
+| 25.7.  | Kerholaisten kanssa käytiin Blenderissä läpi sculptaamista, riggausta ja animointia  | 7 |
+| 27.7.  | Pelikerhossa pidettiin peliprojektien esittelyilta, jossa oli osallistujina kerholaisia, Sepelin jäseniä sekä ulkopuolisia henkilöitä.  | 4 |
+| 8.8.  | Kerholaisten kanssa käytiin läpi Blender Game Engineä  | 4 |
+| 10.8.  | Aloitettiin C3:n opettaminen. Liiverin kuvaaja kävi kuvailemassa  | 3 |
+| 15.8.  | Jatkettiin C3:n käyttöä  | 3 |
+| 17.8.  | Käytiin läpi Blenderillä linnan mallintamista  | 3 |
+| 22.8.  | Blenderissä käytiin läpi tulen, veden ja savun simulointiasekä ihmishahmon luomista pluginin nimeltä ManuelBastioniLAB avulla  | 4 |
+| 24.8.  | Pelialan osaaja Eemeli Jokiperä oli kertomassa pelimusiikin teosta ja kaikesta siihen tarvittavasta  | 6 |
+
+### Tapahtumat 2017
+| Pvm. | Tapahtuma | Lisätietoja | Osallistujamäärä |
+| ------------- | ------------- | ------------- | ------------- |
+| 21.7. | Alvar Aalto Game Jam | Pelijameissa luotiin Alvar Aalto teemaan liittyviä pelejä 31 tunnin aikana | 5 |
+| 27.7. | Peliprojektien esittelyilta | Pelikerhon aikana pidetty peliprojektien esittelyilta. Pelejä olivat esittelemässä Sepelin jäseniä, osallistujina kerholaisia sekä ulkopuolisia henkilöitä | 20 |
+| 26.8. | Meme Game Jam | Kansainväliseksi laajentuneissa pelijameissa oli 24 tuntia aikaa tehdä meemeihin liittyviä pelejä yksin tai tiimeissä. Osallistujia löytyi muun muassa Isosta-Britanniasta, Yhdysvalloista sekä Filippiineiltä. Tätä kirjoittaessa ei vielä ole voittajaa valittu | 10 |
+
+### Menneet tapaamiset ja tapahtumat 2014-2015
 
 Viikko | Pvm. | Aihe
 --- | --- | ---
