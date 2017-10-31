@@ -16,7 +16,7 @@ Erittäin suositeltavat:
 * Tervetuloa /infoesitys
 * Jatkojohdot
 
-Mukavat boonukset:
+Mukavat bonukset:
 
 * Kilpailijoiden ryhmäyttäminen
 * Jussin ohjainlaatikko
