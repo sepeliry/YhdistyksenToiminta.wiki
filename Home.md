@@ -54,6 +54,17 @@ Kaikki sepelikesän 2017 sosiaalisen median julkaisut löytyvät tagillä #sepel
 | 21.8. | Elokuun peliprojektitapaaminen (KAOSK) | |
 | 31.7. | Heinäkuun peliprojektitapaaminen (Jaaksi3) | |
 | 9.7. | Pelidevausiltama kirjastolla | |
+| 2.7. | Pelidevausiltama kirjastolla | |
+| 25.6. | Pelidevausiltama kirjastolla | |
+| 18.6. | Pelidevausiltama kirjastolla | |
+| 11.6. | Kesäkuun peliprojektitapaaminen (KAOSK) | |
+| 11.6. | Pelidevausiltama kirjastolla | |
+| 28.5. | Pelidevausiltama kirjastolla | |
+| 20.5. | Toukokuun peliprojektitapaaminen (KAOSK) | |
+| 20.5. | Pelidevausiltama kirjastolla | |
+| 14.5. | Pelidevausiltama kirjastolla | |
+
+
 
 
 ### Tapahtumat 2018
