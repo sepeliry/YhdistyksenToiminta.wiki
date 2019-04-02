@@ -78,7 +78,7 @@ Kaikki sepelikesän 2017 sosiaalisen median julkaisut löytyvät tagillä #sepel
 | 28.-19.11. | Vaasa Game Days 2018 | Meillä oli taas ständi indie-salissa. Osastollamme oli myös Donkey Games omaa Banana Shake peliään esittelemässä | Satoja ihmisiä |
 | 14.11. | Lähetystö XmasJKL 2018 | Eemeli ja Juho kävivät Jyväskylässä verkostoitumassa | 2 |
 | 10.11. | Pelipäivä pääkirjastossa | Jypeli/C# -peliohjelmointiminikoulutus | n. 10 lasta vanhempineen |
-| 29.-30.5. | Työpajoja Nurmon yläasteella | Pyynnöstä pidetty peliojelmointiaiheisiia työpajajoja
+| 29.-30.5. | Työpajoja Nurmon yläasteella | Pyynnöstä pidetty peliojelmointiaiheisia työpajoja | n. 25 |
 | 4.10. | Peliyrittäjyystapahtuma : rahoitus, pelin julkaisu, markkinointi ja sopimusasiat ja minimessut | Into Seinäjoen kanssa järjestetty järjestyksessä toinen peliyrittäjyystapahtuma, joka keskittyi siihen mitä tapahtuu kun peliyrityksen toiminta käynnistyy | n. 30 |
 | 8.10. ja 10.10. | ETKY:n CodeWeekEU-tapahtuma | Yli puolet tapahtuman ohjaajista oli Sepeli ry:n aktiiveja | n. 50 |
 | 25.9., 11.10. ja 16.10. | Julkisia Unreal4 ja Unity koulutuksia | Osa Preppaamo-hanketta ja CodeweekEU:ta | n. 5 | 
