@@ -28,14 +28,14 @@ Kaikki sepelikesän 2017 sosiaalisen median julkaisut löytyvät tagillä #sepel
 ## Tapaamiset ja toiminta
 
 ### Tapaamiset 2019
+
 | Pvm.  | Aihe | Kokoontumispaikka | Osallistujamäärä |
-| ----- | ---- | ---------------- |
+| ----- | ---- | ----------------  | ---------------- |
 | 20.8. | Elokuun kuukausitapaaminen | Hacklab | n. 12 |
 | 21.5. | Toukokuun kuukausitapaaminen | KAOSK/SeiES | 15 |
 | 19.3. | Maaliskuun kuukausitapaaminen | 3 |
 | 19.2. | Helmikuun kuukausitapaaminen, Healthy Kids -alustus | KAOSK/SeiES | 12 |
 | 22.1. | Tammikuun kuukausitapaaminen | Ranka ry:n kerhotilat | 5 |
-
 
 ### Tapahtumat 2019
 | Pvm. | Tapahtuma | Lisätietoja | Osallistujamäärä |
