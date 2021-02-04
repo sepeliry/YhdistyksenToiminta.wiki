@@ -3,7 +3,7 @@ Vuodet 2020 ja 2021 olivat eriskummalliset koronavirusepidemian vuoksi.
 
 | Pvm.  | Aihe | Kokoontumispaikka | Osallistujamäärä |
 | ----- | ---- | ----------------  | ---------------- |
-| 20.8. | Elokuun kuukausitapaaminen | Hacklab | n. 12 |
+| XX.X. | Kuukausitapaaminen | Hacklab | -- |
 
 ### Tapahtumat 2020-2021
 | Pvm. | Tapahtuma | Lisätietoja | Osallistujamäärä |
