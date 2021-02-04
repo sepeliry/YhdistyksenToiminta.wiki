@@ -27,7 +27,7 @@ Kaikki sepelikesän 2017 sosiaalisen median julkaisut löytyvät tagillä #sepel
 
 ## Tapaamiset ja toiminta
 
-[2019](Tapahtumat 2019)
+[2019](Tapahtumat-2019)
 
 
 
