@@ -47,4 +47,4 @@ Kaikki sepelikesän 2017 sosiaalisen median julkaisut löytyvät tagillä #sepel
 
 
 ## Kerhossa tehtyjä pelejä
-* **Blendercraft** - Minimalistinen Minecraft klooni Blenderillä
+* [Blendercraft] - Minimalistinen Minecraft klooni Blenderillä (Blender 2.7)
