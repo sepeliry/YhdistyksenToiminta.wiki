@@ -4,7 +4,7 @@ Alla on listattuna kaikki Sepeli ry:n vuosikertomukset sen toiminnan alusta eli 
 
 |Vuosi|Kertomus|Kommentit|
 |-----|--------|---------|
-|2014-2015|[[Vuosikertomus2015]]|Ensimmäinen toimintavuosi oli vajaa ja siksi 2014 ja 2014 käsiteltiin yhdessä.|
+|2014-2015|[[Vuosikertomus2015]]|Ensimmäinen toimintavuosi oli vajaa ja siksi 2014 ja 2015 ovat yhdessä.|
 |2016|[[Vuosikertomus2016]]| |
 |2017|[[Vuosikertomus2017]]| |
 |2018|[[Vuosikertomus2018]]| |
