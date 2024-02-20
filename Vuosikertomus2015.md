@@ -30,4 +30,13 @@ syyskokouksen päätöksellä jatkoi J.R. Hallituksen jäseniksi valittiin A.S. 
 ## Olennaiset tapahtumat tilikauden jälkeen
 
 Sepeli ry on järjestänyt yhdessä SeAMK Devhubin kanssa Finnish Game Jam 2016 tapahtuman 29.-
-31.1.2016. Tapahtumaa sponsoroivat Into Seinäjoki O
+31.1.2016. Tapahtumaa sponsoroivat Into Seinäjoki Oy ja Anvia Oy.
+
+## Arvio todennäköisestä tulevasta kehityksestä
+
+Yhdistys jatkaa toimintaansa toimimalla alueen pelinkehittäjiä - niin nuoria kuin jo hieman
+varttuneempiakin - yhteenkokoavana ja innostavana toimijana. Pelinkehitystapahtumien
+järjestäminen on todennäköistä, koulutuksia järjestetään mahdollisuuksien mukaan ja pelikerhoa
+jatketaan mikäli rahoitus- ja ohjaajakysymykset kirkastuvat. Pääasiallinen rajoite toiminnan
+aktiivisuudelle on yhdistyksen hallituksen ja jäsenten rajalliset aikaresurssit. Yhdistyksen
+olemassaololle on silti edelleen tilausta, joten yhdistys pidetään elossa siltä varalta, että toiminta lähitulevaisuudessa kiihtyy.
