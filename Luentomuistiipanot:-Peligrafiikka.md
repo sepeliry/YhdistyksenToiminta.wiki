@@ -1,5 +1,7 @@
 # Antti Isosomppi, Tony Kihlberg – Haluat siis peliartistiksi?
 
+(Ludum Dare 32 Warmup)
+
 ## Alustus
 Alustettiin esittelemällä Cities: Skylines ja sen menestystä.
 
