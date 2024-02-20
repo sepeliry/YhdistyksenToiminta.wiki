@@ -10,3 +10,6 @@ Alla on listattuna kaikki Sepeli ry:n vuosikertomukset sen toiminnan alusta eli 
 |2018|[[Vuosikertomus2018]]| |
 |2019|[[Vuosikertomus2019]]| |
 |2020|[[Vuosikertomus2020]]| |
+|2021|[[Vuosikertomus2021]]| |
+|2022|[[Vuosikertomus2022]]| |
+|2023|[[Vuosikertomus2023]]| |
