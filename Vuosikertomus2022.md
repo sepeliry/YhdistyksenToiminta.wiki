@@ -13,7 +13,7 @@ jäsenmäärä kasvoi 71 jäsenestä 73 jäseneen.
 
 Toimintaansa rahoittaakseen yhdistys haki vuonna 2022 Seinäjoen kaupungin
 nuorisotoimen avustusta 500,00 euroa. Lisäksi yhdistys myi Kompassi-hankkeelle
-asiantuntijaluennon, jonka Jussi Rasku piti yhdistykselle kuluitta. Tämän ansiosta
+asiantuntijaluennon, jonka J.R. piti yhdistykselle kuluitta. Tämän ansiosta
 yhdistyksellä oli elinkeinotuloa 250 euroa, josta varaudumme maksamaan yhteisön
 tuloveroa 50 euroa. Kulut ja tulot huomioiden yhdistyksen tilikausi 1.1.2022-31.12.2022
 oli 274,70 euroa ylijäämäinen.
