@@ -17,4 +17,4 @@ Alla on luetteloitu Ludum Dare - pelinkehityskilpailutapahtuman järjestämiseen
 
 ### Mukavat bonukset:
 * Kilpailijoiden ryhmäyttäminen
-* Jussin ohjainlaatikko
+* Peliohjaimia
