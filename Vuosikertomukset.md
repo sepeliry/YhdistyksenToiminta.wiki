@@ -1,0 +1,5 @@
+Yhdistyksen vuosikertomus esittää yhdistyksen toiminnan ja tilan tietyltä tilikaudelta. Se on pakollinen rekisteröidyille yhdistyksille Suomessa ja tulee laatia vuosittain. Vuosikertomusta käytetään informoimaan yhdistyksen jäseniä, sidosryhmiä ja muita kiinnostuneita osapuolia yhdistyksen toiminnasta, saavutuksista ja taloudellisesta tilasta. Se voi myös tukea avoimuutta ja läpinäkyvyyttä, auttaa hankkimaan rahoitusta ja tukia sekä toimia perustana tulevaisuuden suunnittelulle. Sepeli ry:n toiminnassa se on osa tilinpäätöstä. Alla on listattuna kaikki Sepeli ry:n vuosikertomukset sen toiminnan alusta eli vuodesta 2014 alkaen. Täydellisiin tilipäätöksiin tuloslaskelmineen, taseineen ja liitetietoineen pääset tutustumaan ottamalla yhteyttä yhdistyksen hallitukseen.
+
+|Vuosi|Kertomus|
+|-----|--------|
+|2014-2015|[[Vuosikertomus2015]]|
