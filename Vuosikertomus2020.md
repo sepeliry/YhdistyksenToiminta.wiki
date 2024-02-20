@@ -1,5 +1,5 @@
-## Vuosikertomus 2020
-# Olennaiset tapahtumat tilikaudella
+# Vuosikertomus 2020
+## Olennaiset tapahtumat tilikaudella
 
 Tämä on Sepeli ry:n vuosikertomus vuodelle 2020. Toimintakausi oli yhdistykselle hyvin
 poikkeuksellinen. Kevään 2020 aikana pahentunut ja vuoden loppuessa edelleen jatkunut
