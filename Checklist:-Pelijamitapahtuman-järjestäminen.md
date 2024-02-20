@@ -3,7 +3,7 @@ Alla on luetteloitu esim. Ludum Dare - pelinkehityskilpailutapahtuman järjestä
 ### Kriittiset:
 * Varaa tilat kolmeksi päiväksi
 * Hanki nettiyhteydet tiloihin
-* Hanki kulku- oikeudet tiloihin
+* Hanki kulkuoikeudet tiloihin
 * Osallistumislomakkeen avaaminen netissä
 * Tulostetut ilmoitukset ja kulkuohjeet oviin
 * Mainostus
