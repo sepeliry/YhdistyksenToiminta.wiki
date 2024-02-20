@@ -4,5 +4,5 @@ Sepeli ry on toimintansa aikana järjestänyt useita vierailuluentoja. Ohessa on
 |-----|-------------|-----------|
 |2014|[[Luentomuistiinpanot:-Pelitekoäly]]|
 |2015|[[Luentomuistiinpanot:-Pelien-ansaintamallit]]||
-|2015|[[]]||
+|2015|[[Luentomuistiipanot:-Peligrafiikka]]||
 
