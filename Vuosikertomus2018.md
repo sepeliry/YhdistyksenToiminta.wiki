@@ -11,7 +11,7 @@ Toimintakauden suurin ponnistus oli osallistuminen Selmu ry:n hallinnoimaan
 Preppaamo-hankkeseen. Sepeli ry:n roolina oli tarjota asiantuntijapalveluita
 pelikehityksestä ja peliliiketoiminnasta kiinnostuneille hankkeen asiakkaille. Sepeli ry:n
 kokonaislaskutus hankkeessa oli 6868,40 euroa, josta joulukuun lasku 624,48 euroa
-kohdentuu vuodelle 2019. Pekka Heikkilä palkattiin koordinoimaan tätä hanketta Sepeli
+kohdentuu vuodelle 2019. P.H. palkattiin koordinoimaan tätä hanketta Sepeli
 ry:n osalta. Hänen toimenkuvanaan oli pitää koulutuksia, palkata vierailuluennoijia ja
 huolehtia tapaamisten käytännön järjestelyistä. Hankkeen aikana järjestimme 28
 tapaamista, jotka sisälsivät minikurssimuotoisia työkalukoulutuksia, vierailuluentoja,
