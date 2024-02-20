@@ -18,7 +18,7 @@ tapaamista, jotka sisälsivät minikurssimuotoisia työkalukoulutuksia, vierailu
 tietoiskuja ja työpajatyyppistä toimintaa.
 
 EPKY tilasi 2018 keväällä 1400 eurolla Sepeli ry:ltä kehitystyötä Aalto-keskus koettuna
--hankkeeseen, jota tekemään Sepeli ry palkkasi Pekka Heikkilän. Hanke on sittemmin
+-hankkeeseen, jota tekemään Sepeli ry palkkasi P.H.:n. Hanke on sittemmin
 saatettu päätökseen Tietoprovinssi 2019 -tapahtumassa, missä osallistujat pääsivät
 kokeilemaan hankkeessa jatkokehitettyä yhteisöllisen mallintamisen työkalua.
 
