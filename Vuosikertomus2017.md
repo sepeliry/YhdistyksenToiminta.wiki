@@ -3,8 +3,7 @@
 ## Olennaiset tapahtumat tilikaudella
 
 Tämä on Sepeli ry:n vuosikertomus vuodelle 2017. Toimintakauden aikana Sepeli ry on
-jatkanut toimintaansa edistäen pelien tekemisen ja tietotekniikan harrastamisen edellytyk-
-siä Seinäjoen alueella. Jäsenmäärä oli kauden alussa 20 ja kauden päättyessä 33.
+jatkanut toimintaansa edistäen pelien tekemisen ja tietotekniikan harrastamisen edellytyksiä Seinäjoen alueella. Jäsenmäärä oli kauden alussa 20 ja kauden päättyessä 33.
 
 Toimintakausi oli kiireinen erityisesti Buustia toimintaan –hankkeen vuoksi. Alkuvuoden ja
 kesän kuluessa hallitus keskittyi tämän Liiveri-rahoitteisen hankkeen valmisteluun ja
