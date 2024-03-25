@@ -102,5 +102,5 @@ Päätös sääntöjen muuttamisesta ja yhdistyksen purkamisesta on tehtävä yh
 
 ***
 
-[PRH:lta saatu virallinen jäljennös yhdistyksen säännöistä](http://bit.ly/sepelisaannot)
+[Lataa tästä PRH:lta saatu virallinen jäljennös yhdistyksen säännöistä.](http://bit.ly/sepelisaannot)
 
