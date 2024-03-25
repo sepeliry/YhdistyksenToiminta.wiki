@@ -99,3 +99,8 @@ Mikäli yhdistyksen jäsen haluaa saada jonkin asian yhdistyksen kevät- tai syy
 §12. Sääntöjen muuttaminen ja yhdistyksen purkaminen 
 
 Päätös sääntöjen muuttamisesta ja yhdistyksen purkamisesta on tehtävä yhdistyksen kokouksessa vähintään kolmen neljäsosan (3/4) enemmistöllä annetuista äänistä. Kokouskutsussa on mainittava sääntöjen muuttamisesta tai yhdistyksen purkamisesta. Yhdistyksen purkautuessa käytetään yhdistyksen varat yhdistyksen tarkoituksen edistämiseen purkamisesta päättävän kokouksen määräämällä tavalla. Yhdistyksen tullessa lakkautetuksi käytetään sen varat samaan tarkoitukseen.
+
+***
+
+[PRH:lta saatu virallinen jäljennös yhdistyksen säännöistä](http://bit.ly/sepelisaannot)
+
