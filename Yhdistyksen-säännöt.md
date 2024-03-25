@@ -1,3 +1,5 @@
+***
+
 YHDISTYKSEN SÄÄNNÖT 
 
 Nimi:  Sepeli ry
@@ -10,8 +12,10 @@ Merkitty rekisteriin: 30.09.2014
 
 Jäljennös annettu: 30.09.2014 
 
+***
 
- 1. Yhdistyksen nimi ja kotipaikka
+
+`1.` Yhdistyksen nimi ja kotipaikka
 
 Yhdistyksen nimi on Sepeli ry. Nimi on lyhennys Seinäjoen Pelikehittäjistä. Yhdistyksen kotipaikka on Seinäjoki.
 
