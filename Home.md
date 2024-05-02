@@ -43,7 +43,7 @@ Kaikki sepelikesän 2017 sosiaalisen median julkaisut löytyvät tagillä #sepel
 * [Ladattavissa versionhallinnasta](https://github.com/sepeliry/Pelikerho/tree/master/Kalvot)
 
 ## Kerhon tuottamat peli-ideat
-[[Peli-ideakilpailu syksyllä 2014]]
+[[Peli‐ideakilpailu-syksyllä-2014]]
 
 
 ## Kerhossa tehtyjä pelejä
