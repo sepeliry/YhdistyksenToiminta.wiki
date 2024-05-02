@@ -4,7 +4,7 @@
 * [[Peli–idea : Honesty]]
 * [[Peli–idea : Demon's Hack]]
 * [[Peli–idea : S Adventure]]
-* [[Peli–idea : Kyōiku kanji Quest – Quest of the 47 Ronin]]
+* [[Peli–idea : Kyōiku kanji Quest  – Quest of the 47 Ronin]]
 * [[Peli–idea : ActionMovieTactics]]
 
 # Johdanto
